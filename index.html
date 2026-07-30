@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kenya GCP Explorer — counties and sectors</title>
+    <meta
+      name="description"
+      content="Linked treemaps of Kenya's Gross County Product: click a county to see its sector mix, click a sector to see which counties produce it."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__id">
+        <h1>Gross County Product</h1>
+        <p class="masthead__sub">Kenya · county economies and what they produce</p>
+      </div>
+
+      <div class="masthead__controls">
+        <span class="badge" title="Replace public/data/gcp_county_sector.csv with official KNBS tables">
+          Sample data
+        </span>
+        <div class="years" role="group" aria-label="Year"></div>
+      </div>
+    </header>
+
+    <main class="board">
+      <section class="panel" id="panel-county">
+        <div class="panel__head">
+          <p class="panel__eyebrow">Where it is produced</p>
+          <h2 class="panel__title">Counties</h2>
+          <p class="panel__total" data-role="total">—</p>
+        </div>
+        <div class="panel__plot" data-role="plot"></div>
+      </section>
+
+      <!-- the spine: the physical link between the two panels -->
+      <aside class="spine" aria-label="Active selection">
+        <div class="spine__line" aria-hidden="true"></div>
+        <div class="spine__chips" data-role="chips"></div>
+        <button class="spine__reset" type="button" data-role="reset" hidden>Clear</button>
+      </aside>
+
+      <section class="panel" id="panel-sector">
+        <div class="panel__head">
+          <p class="panel__eyebrow">What is produced</p>
+          <h2 class="panel__title">Sectors</h2>
+          <p class="panel__total" data-role="total">—</p>
+        </div>
+        <div class="panel__plot" data-role="plot"></div>
+      </section>
+    </main>
+
+    <p class="status" role="status" aria-live="polite" data-role="status"></p>
+
+    <footer class="colophon">
+      <p>
+        Structure follows KNBS Gross County Product reporting (47 counties × economic activity).
+        Figures in this build are synthetic placeholders — swap in the official tables before
+        drawing any conclusions.
+      </p>
+    </footer>
+
+    <div class="tooltip" data-role="tooltip" hidden></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

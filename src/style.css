@@ -1,0 +1,439 @@
+:root {
+  --paper: #edf0ea;
+  --panel: #fbfcfa;
+  --ink: #16211c;
+  --ink-soft: #5c6863;
+  --rule: #d3dace;
+  --chrome: #0f3d56;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-ui: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-num: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --gap: 18px;
+  --radius: 3px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ------------------------------------------------------------- masthead */
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px var(--gap) 12px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.masthead h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(22px, 3.4vw, 34px);
+  font-variation-settings: 'opsz' 40, 'SOFT' 0, 'WONK' 1;
+  letter-spacing: -0.015em;
+  line-height: 1;
+}
+
+.masthead__sub {
+  margin: 5px 0 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.masthead__controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.badge {
+  font-family: var(--font-num);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7a4a12;
+  background: #f6e3c4;
+  border: 1px solid #e0c495;
+  border-radius: 2px;
+  padding: 4px 7px;
+  cursor: help;
+}
+
+.years {
+  display: flex;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.years button {
+  appearance: none;
+  border: 0;
+  border-left: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--font-num);
+  font-size: 12px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.years button:first-child {
+  border-left: 0;
+}
+
+.years button[aria-pressed='true'] {
+  background: var(--chrome);
+  color: #fff;
+}
+
+/* ---------------------------------------------------------------- board */
+
+.board {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 86px 1fr;
+  grid-template-areas: "counties spine sectors";
+  gap: 0;
+  padding: var(--gap);
+}
+
+.panel {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+#panel-county {
+  grid-area: counties;
+}
+
+#panel-sector {
+  grid-area: sectors;
+}
+
+.panel__head {
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.panel__eyebrow {
+  margin: 0;
+  font-family: var(--font-num);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.panel__title {
+  margin: 3px 0 0;
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 28, 'WONK' 1;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 1.1;
+}
+
+.panel__total {
+  margin: 4px 0 0;
+  font-family: var(--font-num);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.panel__total b {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.panel__plot {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 400px;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- spine */
+/* The one deliberate flourish: a ledger rail that makes the cross-filter
+   feel like a physical connection between the two panels. */
+
+.spine {
+  grid-area: spine;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 8px;
+}
+
+.spine__line {
+  position: absolute;
+  inset: 24px auto 24px 50%;
+  width: 1px;
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--rule) 0 6px,
+    transparent 6px 11px
+  );
+}
+
+.spine__chips {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.chip {
+  background: var(--panel);
+  border: 1px solid var(--chrome);
+  border-radius: var(--radius);
+  padding: 6px 7px;
+  text-align: center;
+  line-height: 1.25;
+}
+
+.chip__label {
+  display: block;
+  font-family: var(--font-num);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.chip__value {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.spine__reset {
+  position: relative;
+  appearance: none;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  border-radius: var(--radius);
+  font-family: var(--font-num);
+  font-size: 11px;
+  color: var(--ink-soft);
+  padding: 5px 9px;
+  cursor: pointer;
+}
+
+.spine__reset:hover {
+  border-color: var(--chrome);
+  color: var(--chrome);
+}
+
+/* -------------------------------------------------------------- treemap */
+
+.treemap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: hidden;
+}
+
+.group {
+  position: absolute;
+  z-index: 1;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--group-color) 28%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--group-color) 52%, transparent);
+  pointer-events: none;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--group-color) 35%, transparent);
+}
+
+.group__label {
+  display: block;
+  padding: 3px 5px 0;
+  font-family: var(--font-num);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #3a453f;
+  color: color-mix(in srgb, var(--group-color) 78%, #000);
+  white-space: nowrap;
+}
+
+.cell {
+  position: absolute;
+  z-index: 2;
+  appearance: none;
+  border: 0;
+  margin: 0;
+  padding: 4px 5px;
+  border-radius: 1px;
+  background: var(--cell-color);
+  color: #fff;
+  font-family: var(--font-ui);
+  text-align: left;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 2px;
+  transition: filter 120ms ease, box-shadow 120ms ease;
+}
+
+.cell:hover {
+  filter: brightness(1.16);
+}
+
+.cell:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+.cell.is-selected {
+  box-shadow: inset 0 0 0 2px var(--ink), inset 0 0 0 4px rgba(255, 255, 255, 0.55);
+}
+
+.cell__name {
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.15;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cell__value {
+  font-family: var(--font-num);
+  font-size: 11px;
+  opacity: 0.86;
+  white-space: nowrap;
+}
+
+/* -------------------------------------------------------------- tooltip */
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  pointer-events: none;
+  background: var(--ink);
+  color: #f4f6f2;
+  border-radius: var(--radius);
+  padding: 7px 9px;
+  font-size: 12px;
+  line-height: 1.35;
+  max-width: 230px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
+
+.tooltip b {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.tooltip span {
+  font-family: var(--font-num);
+  opacity: 0.82;
+}
+
+/* ------------------------------------------------------------ footer etc */
+
+.status {
+  margin: 0;
+  padding: 0 var(--gap);
+  font-size: 12px;
+  color: var(--ink-soft);
+  min-height: 1em;
+}
+
+.colophon {
+  margin: 0;
+  padding: 8px var(--gap) 16px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  max-width: 78ch;
+}
+
+/* ----------------------------------------------------------- responsive */
+
+@media (max-width: 480px) {
+  .board {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(300px, 1fr) auto minmax(300px, 1fr);
+    grid-template-areas: 
+      "counties"
+      "spine"
+      "sectors";
+  }
+
+  #panel-county {
+    grid-area: counties;
+  }
+
+  #panel-sector {
+    grid-area: sectors;
+  }
+
+  .spine {
+    grid-area: spine;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+
+  .spine__line {
+    inset: 50% 12px auto 12px;
+    width: auto;
+    height: 1px;
+    background: repeating-linear-gradient(to right, var(--rule) 0 6px, transparent 6px 11px);
+  }
+
+  .spine__chips {
+    flex-direction: row;
+    width: auto;
+    flex: 1 1 auto;
+  }
+
+  .chip {
+    flex: 1 1 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+  }
+}

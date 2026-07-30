@@ -1,0 +1,2539 @@
+year,region,county,sector_group,sector,value
+2022,Coast,Mombasa,Primary,"Agriculture, forestry and fishing",4723
+2022,Coast,Mombasa,Primary,Mining and quarrying,2077
+2022,Coast,Mombasa,Manufacturing,Manufacturing,104304
+2022,Coast,Mombasa,Other industry,Electricity supply,15227
+2022,Coast,Mombasa,Other industry,Water supply and waste collection,1722
+2022,Coast,Mombasa,Other industry,Construction,81502
+2022,Coast,Mombasa,Services,Wholesale and retail trade,67423
+2022,Coast,Mombasa,Services,Transport and storage,131411
+2022,Coast,Mombasa,Services,Accommodation and food services,13849
+2022,Coast,Mombasa,Services,Information and communication,15937
+2022,Coast,Mombasa,Services,Financial and insurance activities,55460
+2022,Coast,Mombasa,Services,Real estate activities,62501
+2022,Coast,Mombasa,Services,Professional and technical services,8251
+2022,Coast,Mombasa,Services,Administrative support services,6577
+2022,Coast,Mombasa,Services,Public administration and defence,21146
+2022,Coast,Mombasa,Services,Education,8725
+2022,Coast,Mombasa,Services,Human health and social work,9550
+2022,Coast,Mombasa,Services,Other service activities,13155
+2022,Coast,Kwale,Primary,"Agriculture, forestry and fishing",47896
+2022,Coast,Kwale,Primary,Mining and quarrying,16381
+2022,Coast,Kwale,Manufacturing,Manufacturing,7048
+2022,Coast,Kwale,Other industry,Electricity supply,2046
+2022,Coast,Kwale,Other industry,Water supply and waste collection,704
+2022,Coast,Kwale,Other industry,Construction,6468
+2022,Coast,Kwale,Services,Wholesale and retail trade,2204
+2022,Coast,Kwale,Services,Transport and storage,17023
+2022,Coast,Kwale,Services,Accommodation and food services,5122
+2022,Coast,Kwale,Services,Information and communication,2595
+2022,Coast,Kwale,Services,Financial and insurance activities,1678
+2022,Coast,Kwale,Services,Real estate activities,11280
+2022,Coast,Kwale,Services,Professional and technical services,1911
+2022,Coast,Kwale,Services,Administrative support services,1175
+2022,Coast,Kwale,Services,Public administration and defence,13802
+2022,Coast,Kwale,Services,Education,8097
+2022,Coast,Kwale,Services,Human health and social work,4013
+2022,Coast,Kwale,Services,Other service activities,3547
+2022,Coast,Kilifi,Primary,"Agriculture, forestry and fishing",51778
+2022,Coast,Kilifi,Primary,Mining and quarrying,5988
+2022,Coast,Kilifi,Manufacturing,Manufacturing,48360
+2022,Coast,Kilifi,Other industry,Electricity supply,5256
+2022,Coast,Kilifi,Other industry,Water supply and waste collection,2365
+2022,Coast,Kilifi,Other industry,Construction,3131
+2022,Coast,Kilifi,Services,Wholesale and retail trade,13146
+2022,Coast,Kilifi,Services,Transport and storage,45137
+2022,Coast,Kilifi,Services,Accommodation and food services,4725
+2022,Coast,Kilifi,Services,Information and communication,7152
+2022,Coast,Kilifi,Services,Financial and insurance activities,4404
+2022,Coast,Kilifi,Services,Real estate activities,22406
+2022,Coast,Kilifi,Services,Professional and technical services,4343
+2022,Coast,Kilifi,Services,Administrative support services,2665
+2022,Coast,Kilifi,Services,Public administration and defence,15981
+2022,Coast,Kilifi,Services,Education,15225
+2022,Coast,Kilifi,Services,Human health and social work,5193
+2022,Coast,Kilifi,Services,Other service activities,7383
+2022,Coast,Tana River,Primary,"Agriculture, forestry and fishing",12516
+2022,Coast,Tana River,Primary,Mining and quarrying,102
+2022,Coast,Tana River,Manufacturing,Manufacturing,822
+2022,Coast,Tana River,Other industry,Electricity supply,58
+2022,Coast,Tana River,Other industry,Water supply and waste collection,202
+2022,Coast,Tana River,Other industry,Construction,244
+2022,Coast,Tana River,Services,Wholesale and retail trade,1615
+2022,Coast,Tana River,Services,Transport and storage,4347
+2022,Coast,Tana River,Services,Accommodation and food services,48
+2022,Coast,Tana River,Services,Information and communication,967
+2022,Coast,Tana River,Services,Financial and insurance activities,354
+2022,Coast,Tana River,Services,Real estate activities,2255
+2022,Coast,Tana River,Services,Professional and technical services,380
+2022,Coast,Tana River,Services,Administrative support services,412
+2022,Coast,Tana River,Services,Public administration and defence,9447
+2022,Coast,Tana River,Services,Education,2093
+2022,Coast,Tana River,Services,Human health and social work,1203
+2022,Coast,Tana River,Services,Other service activities,785
+2022,Coast,Lamu,Primary,"Agriculture, forestry and fishing",13220
+2022,Coast,Lamu,Primary,Mining and quarrying,226
+2022,Coast,Lamu,Manufacturing,Manufacturing,1303
+2022,Coast,Lamu,Other industry,Electricity supply,159
+2022,Coast,Lamu,Other industry,Water supply and waste collection,99
+2022,Coast,Lamu,Other industry,Construction,217
+2022,Coast,Lamu,Services,Wholesale and retail trade,3010
+2022,Coast,Lamu,Services,Transport and storage,10362
+2022,Coast,Lamu,Services,Accommodation and food services,334
+2022,Coast,Lamu,Services,Information and communication,847
+2022,Coast,Lamu,Services,Financial and insurance activities,503
+2022,Coast,Lamu,Services,Real estate activities,2352
+2022,Coast,Lamu,Services,Professional and technical services,432
+2022,Coast,Lamu,Services,Administrative support services,346
+2022,Coast,Lamu,Services,Public administration and defence,5611
+2022,Coast,Lamu,Services,Education,1241
+2022,Coast,Lamu,Services,Human health and social work,1412
+2022,Coast,Lamu,Services,Other service activities,840
+2022,Coast,Taita/Taveta,Primary,"Agriculture, forestry and fishing",18183
+2022,Coast,Taita/Taveta,Primary,Mining and quarrying,1306
+2022,Coast,Taita/Taveta,Manufacturing,Manufacturing,2756
+2022,Coast,Taita/Taveta,Other industry,Electricity supply,501
+2022,Coast,Taita/Taveta,Other industry,Water supply and waste collection,647
+2022,Coast,Taita/Taveta,Other industry,Construction,4314
+2022,Coast,Taita/Taveta,Services,Wholesale and retail trade,14656
+2022,Coast,Taita/Taveta,Services,Transport and storage,9241
+2022,Coast,Taita/Taveta,Services,Accommodation and food services,1433
+2022,Coast,Taita/Taveta,Services,Information and communication,1648
+2022,Coast,Taita/Taveta,Services,Financial and insurance activities,1247
+2022,Coast,Taita/Taveta,Services,Real estate activities,5473
+2022,Coast,Taita/Taveta,Services,Professional and technical services,1290
+2022,Coast,Taita/Taveta,Services,Administrative support services,1091
+2022,Coast,Taita/Taveta,Services,Public administration and defence,9954
+2022,Coast,Taita/Taveta,Services,Education,3596
+2022,Coast,Taita/Taveta,Services,Human health and social work,866
+2022,Coast,Taita/Taveta,Services,Other service activities,1980
+2022,North Eastern,Garissa,Primary,"Agriculture, forestry and fishing",20808
+2022,North Eastern,Garissa,Primary,Mining and quarrying,1004
+2022,North Eastern,Garissa,Manufacturing,Manufacturing,1422
+2022,North Eastern,Garissa,Other industry,Electricity supply,911
+2022,North Eastern,Garissa,Other industry,Water supply and waste collection,1002
+2022,North Eastern,Garissa,Other industry,Construction,3049
+2022,North Eastern,Garissa,Services,Wholesale and retail trade,6476
+2022,North Eastern,Garissa,Services,Transport and storage,3417
+2022,North Eastern,Garissa,Services,Accommodation and food services,657
+2022,North Eastern,Garissa,Services,Information and communication,957
+2022,North Eastern,Garissa,Services,Financial and insurance activities,1252
+2022,North Eastern,Garissa,Services,Real estate activities,4507
+2022,North Eastern,Garissa,Services,Professional and technical services,285
+2022,North Eastern,Garissa,Services,Administrative support services,537
+2022,North Eastern,Garissa,Services,Public administration and defence,12585
+2022,North Eastern,Garissa,Services,Education,3591
+2022,North Eastern,Garissa,Services,Human health and social work,4136
+2022,North Eastern,Garissa,Services,Other service activities,1289
+2022,North Eastern,Wajir,Primary,"Agriculture, forestry and fishing",23268
+2022,North Eastern,Wajir,Primary,Mining and quarrying,807
+2022,North Eastern,Wajir,Manufacturing,Manufacturing,1291
+2022,North Eastern,Wajir,Other industry,Electricity supply,100
+2022,North Eastern,Wajir,Other industry,Water supply and waste collection,329
+2022,North Eastern,Wajir,Other industry,Construction,6429
+2022,North Eastern,Wajir,Services,Wholesale and retail trade,1198
+2022,North Eastern,Wajir,Services,Transport and storage,4705
+2022,North Eastern,Wajir,Services,Accommodation and food services,56
+2022,North Eastern,Wajir,Services,Information and communication,424
+2022,North Eastern,Wajir,Services,Financial and insurance activities,496
+2022,North Eastern,Wajir,Services,Real estate activities,1900
+2022,North Eastern,Wajir,Services,Professional and technical services,247
+2022,North Eastern,Wajir,Services,Administrative support services,294
+2022,North Eastern,Wajir,Services,Public administration and defence,16026
+2022,North Eastern,Wajir,Services,Education,3648
+2022,North Eastern,Wajir,Services,Human health and social work,3108
+2022,North Eastern,Wajir,Services,Other service activities,949
+2022,North Eastern,Mandera,Primary,"Agriculture, forestry and fishing",19555
+2022,North Eastern,Mandera,Primary,Mining and quarrying,319
+2022,North Eastern,Mandera,Manufacturing,Manufacturing,1358
+2022,North Eastern,Mandera,Other industry,Electricity supply,126
+2022,North Eastern,Mandera,Other industry,Water supply and waste collection,342
+2022,North Eastern,Mandera,Other industry,Construction,5231
+2022,North Eastern,Mandera,Services,Wholesale and retail trade,1662
+2022,North Eastern,Mandera,Services,Transport and storage,2765
+2022,North Eastern,Mandera,Services,Accommodation and food services,148
+2022,North Eastern,Mandera,Services,Information and communication,861
+2022,North Eastern,Mandera,Services,Financial and insurance activities,849
+2022,North Eastern,Mandera,Services,Real estate activities,3859
+2022,North Eastern,Mandera,Services,Professional and technical services,231
+2022,North Eastern,Mandera,Services,Administrative support services,385
+2022,North Eastern,Mandera,Services,Public administration and defence,16742
+2022,North Eastern,Mandera,Services,Education,4442
+2022,North Eastern,Mandera,Services,Human health and social work,3767
+2022,North Eastern,Mandera,Services,Other service activities,1097
+2022,Eastern,Marsabit,Primary,"Agriculture, forestry and fishing",17826
+2022,Eastern,Marsabit,Primary,Mining and quarrying,129
+2022,Eastern,Marsabit,Manufacturing,Manufacturing,745
+2022,Eastern,Marsabit,Other industry,Electricity supply,12144
+2022,Eastern,Marsabit,Other industry,Water supply and waste collection,153
+2022,Eastern,Marsabit,Other industry,Construction,16157
+2022,Eastern,Marsabit,Services,Wholesale and retail trade,1914
+2022,Eastern,Marsabit,Services,Transport and storage,3454
+2022,Eastern,Marsabit,Services,Accommodation and food services,204
+2022,Eastern,Marsabit,Services,Information and communication,886
+2022,Eastern,Marsabit,Services,Financial and insurance activities,901
+2022,Eastern,Marsabit,Services,Real estate activities,2428
+2022,Eastern,Marsabit,Services,Professional and technical services,358
+2022,Eastern,Marsabit,Services,Administrative support services,474
+2022,Eastern,Marsabit,Services,Public administration and defence,10063
+2022,Eastern,Marsabit,Services,Education,2146
+2022,Eastern,Marsabit,Services,Human health and social work,2471
+2022,Eastern,Marsabit,Services,Other service activities,1089
+2022,Eastern,Isiolo,Primary,"Agriculture, forestry and fishing",4567
+2022,Eastern,Isiolo,Primary,Mining and quarrying,72
+2022,Eastern,Isiolo,Manufacturing,Manufacturing,582
+2022,Eastern,Isiolo,Other industry,Electricity supply,128
+2022,Eastern,Isiolo,Other industry,Water supply and waste collection,267
+2022,Eastern,Isiolo,Other industry,Construction,3862
+2022,Eastern,Isiolo,Services,Wholesale and retail trade,3314
+2022,Eastern,Isiolo,Services,Transport and storage,2332
+2022,Eastern,Isiolo,Services,Accommodation and food services,594
+2022,Eastern,Isiolo,Services,Information and communication,738
+2022,Eastern,Isiolo,Services,Financial and insurance activities,620
+2022,Eastern,Isiolo,Services,Real estate activities,1929
+2022,Eastern,Isiolo,Services,Professional and technical services,483
+2022,Eastern,Isiolo,Services,Administrative support services,674
+2022,Eastern,Isiolo,Services,Public administration and defence,8224
+2022,Eastern,Isiolo,Services,Education,1404
+2022,Eastern,Isiolo,Services,Human health and social work,2035
+2022,Eastern,Isiolo,Services,Other service activities,969
+2022,Eastern,Meru,Primary,"Agriculture, forestry and fishing",224721
+2022,Eastern,Meru,Primary,Mining and quarrying,5650
+2022,Eastern,Meru,Manufacturing,Manufacturing,19728
+2022,Eastern,Meru,Other industry,Electricity supply,966
+2022,Eastern,Meru,Other industry,Water supply and waste collection,992
+2022,Eastern,Meru,Other industry,Construction,9704
+2022,Eastern,Meru,Services,Wholesale and retail trade,11826
+2022,Eastern,Meru,Services,Transport and storage,50723
+2022,Eastern,Meru,Services,Accommodation and food services,1021
+2022,Eastern,Meru,Services,Information and communication,4595
+2022,Eastern,Meru,Services,Financial and insurance activities,9267
+2022,Eastern,Meru,Services,Real estate activities,22349
+2022,Eastern,Meru,Services,Professional and technical services,5283
+2022,Eastern,Meru,Services,Administrative support services,2941
+2022,Eastern,Meru,Services,Public administration and defence,18003
+2022,Eastern,Meru,Services,Education,15564
+2022,Eastern,Meru,Services,Human health and social work,6710
+2022,Eastern,Meru,Services,Other service activities,7432
+2022,Eastern,Tharaka-Nithi,Primary,"Agriculture, forestry and fishing",28855
+2022,Eastern,Tharaka-Nithi,Primary,Mining and quarrying,330
+2022,Eastern,Tharaka-Nithi,Manufacturing,Manufacturing,3211
+2022,Eastern,Tharaka-Nithi,Other industry,Electricity supply,216
+2022,Eastern,Tharaka-Nithi,Other industry,Water supply and waste collection,364
+2022,Eastern,Tharaka-Nithi,Other industry,Construction,6951
+2022,Eastern,Tharaka-Nithi,Services,Wholesale and retail trade,1808
+2022,Eastern,Tharaka-Nithi,Services,Transport and storage,9826
+2022,Eastern,Tharaka-Nithi,Services,Accommodation and food services,1559
+2022,Eastern,Tharaka-Nithi,Services,Information and communication,1805
+2022,Eastern,Tharaka-Nithi,Services,Financial and insurance activities,920
+2022,Eastern,Tharaka-Nithi,Services,Real estate activities,2899
+2022,Eastern,Tharaka-Nithi,Services,Professional and technical services,1428
+2022,Eastern,Tharaka-Nithi,Services,Administrative support services,905
+2022,Eastern,Tharaka-Nithi,Services,Public administration and defence,8339
+2022,Eastern,Tharaka-Nithi,Services,Education,7286
+2022,Eastern,Tharaka-Nithi,Services,Human health and social work,2513
+2022,Eastern,Tharaka-Nithi,Services,Other service activities,1531
+2022,Eastern,Embu,Primary,"Agriculture, forestry and fishing",47566
+2022,Eastern,Embu,Primary,Mining and quarrying,408
+2022,Eastern,Embu,Manufacturing,Manufacturing,4285
+2022,Eastern,Embu,Other industry,Electricity supply,16262
+2022,Eastern,Embu,Other industry,Water supply and waste collection,1271
+2022,Eastern,Embu,Other industry,Construction,17190
+2022,Eastern,Embu,Services,Wholesale and retail trade,11624
+2022,Eastern,Embu,Services,Transport and storage,39608
+2022,Eastern,Embu,Services,Accommodation and food services,1871
+2022,Eastern,Embu,Services,Information and communication,2649
+2022,Eastern,Embu,Services,Financial and insurance activities,3511
+2022,Eastern,Embu,Services,Real estate activities,8279
+2022,Eastern,Embu,Services,Professional and technical services,2315
+2022,Eastern,Embu,Services,Administrative support services,1509
+2022,Eastern,Embu,Services,Public administration and defence,9987
+2022,Eastern,Embu,Services,Education,6465
+2022,Eastern,Embu,Services,Human health and social work,3729
+2022,Eastern,Embu,Services,Other service activities,2977
+2022,Eastern,Kitui,Primary,"Agriculture, forestry and fishing",51949
+2022,Eastern,Kitui,Primary,Mining and quarrying,1167
+2022,Eastern,Kitui,Manufacturing,Manufacturing,4166
+2022,Eastern,Kitui,Other industry,Electricity supply,316
+2022,Eastern,Kitui,Other industry,Water supply and waste collection,1274
+2022,Eastern,Kitui,Other industry,Construction,4605
+2022,Eastern,Kitui,Services,Wholesale and retail trade,7510
+2022,Eastern,Kitui,Services,Transport and storage,30055
+2022,Eastern,Kitui,Services,Accommodation and food services,2038
+2022,Eastern,Kitui,Services,Information and communication,3479
+2022,Eastern,Kitui,Services,Financial and insurance activities,2251
+2022,Eastern,Kitui,Services,Real estate activities,8439
+2022,Eastern,Kitui,Services,Professional and technical services,2693
+2022,Eastern,Kitui,Services,Administrative support services,1828
+2022,Eastern,Kitui,Services,Public administration and defence,16691
+2022,Eastern,Kitui,Services,Education,14474
+2022,Eastern,Kitui,Services,Human health and social work,5993
+2022,Eastern,Kitui,Services,Other service activities,4690
+2022,Eastern,Machakos,Primary,"Agriculture, forestry and fishing",60491
+2022,Eastern,Machakos,Primary,Mining and quarrying,17319
+2022,Eastern,Machakos,Manufacturing,Manufacturing,77889
+2022,Eastern,Machakos,Other industry,Electricity supply,8351
+2022,Eastern,Machakos,Other industry,Water supply and waste collection,1362
+2022,Eastern,Machakos,Other industry,Construction,35180
+2022,Eastern,Machakos,Services,Wholesale and retail trade,36361
+2022,Eastern,Machakos,Services,Transport and storage,42129
+2022,Eastern,Machakos,Services,Accommodation and food services,4566
+2022,Eastern,Machakos,Services,Information and communication,9181
+2022,Eastern,Machakos,Services,Financial and insurance activities,6985
+2022,Eastern,Machakos,Services,Real estate activities,34874
+2022,Eastern,Machakos,Services,Professional and technical services,7605
+2022,Eastern,Machakos,Services,Administrative support services,4612
+2022,Eastern,Machakos,Services,Public administration and defence,16187
+2022,Eastern,Machakos,Services,Education,15498
+2022,Eastern,Machakos,Services,Human health and social work,5492
+2022,Eastern,Machakos,Services,Other service activities,9472
+2022,Eastern,Makueni,Primary,"Agriculture, forestry and fishing",35861
+2022,Eastern,Makueni,Primary,Mining and quarrying,1145
+2022,Eastern,Makueni,Manufacturing,Manufacturing,4945
+2022,Eastern,Makueni,Other industry,Electricity supply,518
+2022,Eastern,Makueni,Other industry,Water supply and waste collection,727
+2022,Eastern,Makueni,Other industry,Construction,6580
+2022,Eastern,Makueni,Services,Wholesale and retail trade,12142
+2022,Eastern,Makueni,Services,Transport and storage,21218
+2022,Eastern,Makueni,Services,Accommodation and food services,2105
+2022,Eastern,Makueni,Services,Information and communication,2600
+2022,Eastern,Makueni,Services,Financial and insurance activities,1669
+2022,Eastern,Makueni,Services,Real estate activities,6502
+2022,Eastern,Makueni,Services,Professional and technical services,3124
+2022,Eastern,Makueni,Services,Administrative support services,1851
+2022,Eastern,Makueni,Services,Public administration and defence,14927
+2022,Eastern,Makueni,Services,Education,11458
+2022,Eastern,Makueni,Services,Human health and social work,4182
+2022,Eastern,Makueni,Services,Other service activities,5064
+2022,Central,Nyandarua,Primary,"Agriculture, forestry and fishing",126450
+2022,Central,Nyandarua,Primary,Mining and quarrying,1273
+2022,Central,Nyandarua,Manufacturing,Manufacturing,2557
+2022,Central,Nyandarua,Other industry,Electricity supply,620
+2022,Central,Nyandarua,Other industry,Water supply and waste collection,413
+2022,Central,Nyandarua,Other industry,Construction,970
+2022,Central,Nyandarua,Services,Wholesale and retail trade,2430
+2022,Central,Nyandarua,Services,Transport and storage,12501
+2022,Central,Nyandarua,Services,Accommodation and food services,1782
+2022,Central,Nyandarua,Services,Information and communication,1426
+2022,Central,Nyandarua,Services,Financial and insurance activities,1692
+2022,Central,Nyandarua,Services,Real estate activities,5611
+2022,Central,Nyandarua,Services,Professional and technical services,2346
+2022,Central,Nyandarua,Services,Administrative support services,1368
+2022,Central,Nyandarua,Services,Public administration and defence,10176
+2022,Central,Nyandarua,Services,Education,6117
+2022,Central,Nyandarua,Services,Human health and social work,1919
+2022,Central,Nyandarua,Services,Other service activities,2448
+2022,Central,Nyeri,Primary,"Agriculture, forestry and fishing",85426
+2022,Central,Nyeri,Primary,Mining and quarrying,4027
+2022,Central,Nyeri,Manufacturing,Manufacturing,13492
+2022,Central,Nyeri,Other industry,Electricity supply,1300
+2022,Central,Nyeri,Other industry,Water supply and waste collection,2118
+2022,Central,Nyeri,Other industry,Construction,2909
+2022,Central,Nyeri,Services,Wholesale and retail trade,23853
+2022,Central,Nyeri,Services,Transport and storage,36195
+2022,Central,Nyeri,Services,Accommodation and food services,2595
+2022,Central,Nyeri,Services,Information and communication,6211
+2022,Central,Nyeri,Services,Financial and insurance activities,9249
+2022,Central,Nyeri,Services,Real estate activities,14178
+2022,Central,Nyeri,Services,Professional and technical services,4224
+2022,Central,Nyeri,Services,Administrative support services,3304
+2022,Central,Nyeri,Services,Public administration and defence,10443
+2022,Central,Nyeri,Services,Education,10436
+2022,Central,Nyeri,Services,Human health and social work,5026
+2022,Central,Nyeri,Services,Other service activities,4309
+2022,Central,Kirinyaga,Primary,"Agriculture, forestry and fishing",63152
+2022,Central,Kirinyaga,Primary,Mining and quarrying,2559
+2022,Central,Kirinyaga,Manufacturing,Manufacturing,8145
+2022,Central,Kirinyaga,Other industry,Electricity supply,662
+2022,Central,Kirinyaga,Other industry,Water supply and waste collection,596
+2022,Central,Kirinyaga,Other industry,Construction,981
+2022,Central,Kirinyaga,Services,Wholesale and retail trade,9054
+2022,Central,Kirinyaga,Services,Transport and storage,22080
+2022,Central,Kirinyaga,Services,Accommodation and food services,5794
+2022,Central,Kirinyaga,Services,Information and communication,3236
+2022,Central,Kirinyaga,Services,Financial and insurance activities,2700
+2022,Central,Kirinyaga,Services,Real estate activities,9343
+2022,Central,Kirinyaga,Services,Professional and technical services,3217
+2022,Central,Kirinyaga,Services,Administrative support services,1585
+2022,Central,Kirinyaga,Services,Public administration and defence,9876
+2022,Central,Kirinyaga,Services,Education,5861
+2022,Central,Kirinyaga,Services,Human health and social work,3853
+2022,Central,Kirinyaga,Services,Other service activities,3696
+2022,Central,Murang'a,Primary,"Agriculture, forestry and fishing",119549
+2022,Central,Murang'a,Primary,Mining and quarrying,4002
+2022,Central,Murang'a,Manufacturing,Manufacturing,11024
+2022,Central,Murang'a,Other industry,Electricity supply,2109
+2022,Central,Murang'a,Other industry,Water supply and waste collection,1210
+2022,Central,Murang'a,Other industry,Construction,16011
+2022,Central,Murang'a,Services,Wholesale and retail trade,6725
+2022,Central,Murang'a,Services,Transport and storage,24053
+2022,Central,Murang'a,Services,Accommodation and food services,3051
+2022,Central,Murang'a,Services,Information and communication,3951
+2022,Central,Murang'a,Services,Financial and insurance activities,3491
+2022,Central,Murang'a,Services,Real estate activities,12895
+2022,Central,Murang'a,Services,Professional and technical services,4645
+2022,Central,Murang'a,Services,Administrative support services,2672
+2022,Central,Murang'a,Services,Public administration and defence,13136
+2022,Central,Murang'a,Services,Education,11215
+2022,Central,Murang'a,Services,Human health and social work,5440
+2022,Central,Murang'a,Services,Other service activities,5073
+2022,Central,Kiambu,Primary,"Agriculture, forestry and fishing",106000
+2022,Central,Kiambu,Primary,Mining and quarrying,7386
+2022,Central,Kiambu,Manufacturing,Manufacturing,88890
+2022,Central,Kiambu,Other industry,Electricity supply,9557
+2022,Central,Kiambu,Other industry,Water supply and waste collection,5710
+2022,Central,Kiambu,Other industry,Construction,120971
+2022,Central,Kiambu,Services,Wholesale and retail trade,38236
+2022,Central,Kiambu,Services,Transport and storage,89671
+2022,Central,Kiambu,Services,Accommodation and food services,6507
+2022,Central,Kiambu,Services,Information and communication,15655
+2022,Central,Kiambu,Services,Financial and insurance activities,23180
+2022,Central,Kiambu,Services,Real estate activities,64662
+2022,Central,Kiambu,Services,Professional and technical services,20523
+2022,Central,Kiambu,Services,Administrative support services,13253
+2022,Central,Kiambu,Services,Public administration and defence,21750
+2022,Central,Kiambu,Services,Education,34453
+2022,Central,Kiambu,Services,Human health and social work,13013
+2022,Central,Kiambu,Services,Other service activities,24074
+2022,Rift Valley,Turkana,Primary,"Agriculture, forestry and fishing",42367
+2022,Rift Valley,Turkana,Primary,Mining and quarrying,1481
+2022,Rift Valley,Turkana,Manufacturing,Manufacturing,2671
+2022,Rift Valley,Turkana,Other industry,Electricity supply,123
+2022,Rift Valley,Turkana,Other industry,Water supply and waste collection,443
+2022,Rift Valley,Turkana,Other industry,Construction,6727
+2022,Rift Valley,Turkana,Services,Wholesale and retail trade,6678
+2022,Rift Valley,Turkana,Services,Transport and storage,27835
+2022,Rift Valley,Turkana,Services,Accommodation and food services,427
+2022,Rift Valley,Turkana,Services,Information and communication,1081
+2022,Rift Valley,Turkana,Services,Financial and insurance activities,1364
+2022,Rift Valley,Turkana,Services,Real estate activities,8313
+2022,Rift Valley,Turkana,Services,Professional and technical services,626
+2022,Rift Valley,Turkana,Services,Administrative support services,884
+2022,Rift Valley,Turkana,Services,Public administration and defence,22853
+2022,Rift Valley,Turkana,Services,Education,5851
+2022,Rift Valley,Turkana,Services,Human health and social work,2012
+2022,Rift Valley,Turkana,Services,Other service activities,1840
+2022,Rift Valley,West Pokot,Primary,"Agriculture, forestry and fishing",29481
+2022,Rift Valley,West Pokot,Primary,Mining and quarrying,5091
+2022,Rift Valley,West Pokot,Manufacturing,Manufacturing,963
+2022,Rift Valley,West Pokot,Other industry,Electricity supply,4241
+2022,Rift Valley,West Pokot,Other industry,Water supply and waste collection,294
+2022,Rift Valley,West Pokot,Other industry,Construction,904
+2022,Rift Valley,West Pokot,Services,Wholesale and retail trade,3167
+2022,Rift Valley,West Pokot,Services,Transport and storage,17384
+2022,Rift Valley,West Pokot,Services,Accommodation and food services,460
+2022,Rift Valley,West Pokot,Services,Information and communication,890
+2022,Rift Valley,West Pokot,Services,Financial and insurance activities,361
+2022,Rift Valley,West Pokot,Services,Real estate activities,2184
+2022,Rift Valley,West Pokot,Services,Professional and technical services,392
+2022,Rift Valley,West Pokot,Services,Administrative support services,454
+2022,Rift Valley,West Pokot,Services,Public administration and defence,10456
+2022,Rift Valley,West Pokot,Services,Education,7140
+2022,Rift Valley,West Pokot,Services,Human health and social work,2447
+2022,Rift Valley,West Pokot,Services,Other service activities,979
+2022,Rift Valley,Samburu,Primary,"Agriculture, forestry and fishing",5676
+2022,Rift Valley,Samburu,Primary,Mining and quarrying,85
+2022,Rift Valley,Samburu,Manufacturing,Manufacturing,1291
+2022,Rift Valley,Samburu,Other industry,Electricity supply,60
+2022,Rift Valley,Samburu,Other industry,Water supply and waste collection,159
+2022,Rift Valley,Samburu,Other industry,Construction,1375
+2022,Rift Valley,Samburu,Services,Wholesale and retail trade,2632
+2022,Rift Valley,Samburu,Services,Transport and storage,3108
+2022,Rift Valley,Samburu,Services,Accommodation and food services,1793
+2022,Rift Valley,Samburu,Services,Information and communication,421
+2022,Rift Valley,Samburu,Services,Financial and insurance activities,472
+2022,Rift Valley,Samburu,Services,Real estate activities,2709
+2022,Rift Valley,Samburu,Services,Professional and technical services,351
+2022,Rift Valley,Samburu,Services,Administrative support services,655
+2022,Rift Valley,Samburu,Services,Public administration and defence,9173
+2022,Rift Valley,Samburu,Services,Education,2018
+2022,Rift Valley,Samburu,Services,Human health and social work,1839
+2022,Rift Valley,Samburu,Services,Other service activities,679
+2022,Rift Valley,Trans Nzoia,Primary,"Agriculture, forestry and fishing",73727
+2022,Rift Valley,Trans Nzoia,Primary,Mining and quarrying,490
+2022,Rift Valley,Trans Nzoia,Manufacturing,Manufacturing,5917
+2022,Rift Valley,Trans Nzoia,Other industry,Electricity supply,534
+2022,Rift Valley,Trans Nzoia,Other industry,Water supply and waste collection,784
+2022,Rift Valley,Trans Nzoia,Other industry,Construction,5474
+2022,Rift Valley,Trans Nzoia,Services,Wholesale and retail trade,18980
+2022,Rift Valley,Trans Nzoia,Services,Transport and storage,36048
+2022,Rift Valley,Trans Nzoia,Services,Accommodation and food services,2546
+2022,Rift Valley,Trans Nzoia,Services,Information and communication,5807
+2022,Rift Valley,Trans Nzoia,Services,Financial and insurance activities,3481
+2022,Rift Valley,Trans Nzoia,Services,Real estate activities,10355
+2022,Rift Valley,Trans Nzoia,Services,Professional and technical services,2406
+2022,Rift Valley,Trans Nzoia,Services,Administrative support services,1391
+2022,Rift Valley,Trans Nzoia,Services,Public administration and defence,11148
+2022,Rift Valley,Trans Nzoia,Services,Education,11069
+2022,Rift Valley,Trans Nzoia,Services,Human health and social work,3297
+2022,Rift Valley,Trans Nzoia,Services,Other service activities,4549
+2022,Rift Valley,Uasin Gishu,Primary,"Agriculture, forestry and fishing",69334
+2022,Rift Valley,Uasin Gishu,Primary,Mining and quarrying,1280
+2022,Rift Valley,Uasin Gishu,Manufacturing,Manufacturing,13566
+2022,Rift Valley,Uasin Gishu,Other industry,Electricity supply,3242
+2022,Rift Valley,Uasin Gishu,Other industry,Water supply and waste collection,2135
+2022,Rift Valley,Uasin Gishu,Other industry,Construction,15167
+2022,Rift Valley,Uasin Gishu,Services,Wholesale and retail trade,25916
+2022,Rift Valley,Uasin Gishu,Services,Transport and storage,55087
+2022,Rift Valley,Uasin Gishu,Services,Accommodation and food services,5067
+2022,Rift Valley,Uasin Gishu,Services,Information and communication,3171
+2022,Rift Valley,Uasin Gishu,Services,Financial and insurance activities,18152
+2022,Rift Valley,Uasin Gishu,Services,Real estate activities,24202
+2022,Rift Valley,Uasin Gishu,Services,Professional and technical services,6051
+2022,Rift Valley,Uasin Gishu,Services,Administrative support services,3237
+2022,Rift Valley,Uasin Gishu,Services,Public administration and defence,14625
+2022,Rift Valley,Uasin Gishu,Services,Education,24497
+2022,Rift Valley,Uasin Gishu,Services,Human health and social work,12548
+2022,Rift Valley,Uasin Gishu,Services,Other service activities,7499
+2022,Rift Valley,Elgeyo/Marakwet,Primary,"Agriculture, forestry and fishing",75114
+2022,Rift Valley,Elgeyo/Marakwet,Primary,Mining and quarrying,871
+2022,Rift Valley,Elgeyo/Marakwet,Manufacturing,Manufacturing,2708
+2022,Rift Valley,Elgeyo/Marakwet,Other industry,Electricity supply,96
+2022,Rift Valley,Elgeyo/Marakwet,Other industry,Water supply and waste collection,279
+2022,Rift Valley,Elgeyo/Marakwet,Other industry,Construction,1524
+2022,Rift Valley,Elgeyo/Marakwet,Services,Wholesale and retail trade,2473
+2022,Rift Valley,Elgeyo/Marakwet,Services,Transport and storage,15068
+2022,Rift Valley,Elgeyo/Marakwet,Services,Accommodation and food services,256
+2022,Rift Valley,Elgeyo/Marakwet,Services,Information and communication,1606
+2022,Rift Valley,Elgeyo/Marakwet,Services,Financial and insurance activities,424
+2022,Rift Valley,Elgeyo/Marakwet,Services,Real estate activities,3592
+2022,Rift Valley,Elgeyo/Marakwet,Services,Professional and technical services,797
+2022,Rift Valley,Elgeyo/Marakwet,Services,Administrative support services,636
+2022,Rift Valley,Elgeyo/Marakwet,Services,Public administration and defence,7698
+2022,Rift Valley,Elgeyo/Marakwet,Services,Education,5367
+2022,Rift Valley,Elgeyo/Marakwet,Services,Human health and social work,2444
+2022,Rift Valley,Elgeyo/Marakwet,Services,Other service activities,918
+2022,Rift Valley,Nandi,Primary,"Agriculture, forestry and fishing",102663
+2022,Rift Valley,Nandi,Primary,Mining and quarrying,1064
+2022,Rift Valley,Nandi,Manufacturing,Manufacturing,14428
+2022,Rift Valley,Nandi,Other industry,Electricity supply,678
+2022,Rift Valley,Nandi,Other industry,Water supply and waste collection,560
+2022,Rift Valley,Nandi,Other industry,Construction,2195
+2022,Rift Valley,Nandi,Services,Wholesale and retail trade,4384
+2022,Rift Valley,Nandi,Services,Transport and storage,16610
+2022,Rift Valley,Nandi,Services,Accommodation and food services,1492
+2022,Rift Valley,Nandi,Services,Information and communication,2365
+2022,Rift Valley,Nandi,Services,Financial and insurance activities,1602
+2022,Rift Valley,Nandi,Services,Real estate activities,7496
+2022,Rift Valley,Nandi,Services,Professional and technical services,2221
+2022,Rift Valley,Nandi,Services,Administrative support services,1228
+2022,Rift Valley,Nandi,Services,Public administration and defence,12173
+2022,Rift Valley,Nandi,Services,Education,10536
+2022,Rift Valley,Nandi,Services,Human health and social work,5600
+2022,Rift Valley,Nandi,Services,Other service activities,3227
+2022,Rift Valley,Baringo,Primary,"Agriculture, forestry and fishing",31829
+2022,Rift Valley,Baringo,Primary,Mining and quarrying,225
+2022,Rift Valley,Baringo,Manufacturing,Manufacturing,4481
+2022,Rift Valley,Baringo,Other industry,Electricity supply,215
+2022,Rift Valley,Baringo,Other industry,Water supply and waste collection,391
+2022,Rift Valley,Baringo,Other industry,Construction,2594
+2022,Rift Valley,Baringo,Services,Wholesale and retail trade,2835
+2022,Rift Valley,Baringo,Services,Transport and storage,15727
+2022,Rift Valley,Baringo,Services,Accommodation and food services,260
+2022,Rift Valley,Baringo,Services,Information and communication,2688
+2022,Rift Valley,Baringo,Services,Financial and insurance activities,1560
+2022,Rift Valley,Baringo,Services,Real estate activities,3699
+2022,Rift Valley,Baringo,Services,Professional and technical services,1817
+2022,Rift Valley,Baringo,Services,Administrative support services,1401
+2022,Rift Valley,Baringo,Services,Public administration and defence,10963
+2022,Rift Valley,Baringo,Services,Education,6428
+2022,Rift Valley,Baringo,Services,Human health and social work,2935
+2022,Rift Valley,Baringo,Services,Other service activities,1731
+2022,Rift Valley,Laikipia,Primary,"Agriculture, forestry and fishing",27440
+2022,Rift Valley,Laikipia,Primary,Mining and quarrying,209
+2022,Rift Valley,Laikipia,Manufacturing,Manufacturing,2946
+2022,Rift Valley,Laikipia,Other industry,Electricity supply,514
+2022,Rift Valley,Laikipia,Other industry,Water supply and waste collection,1364
+2022,Rift Valley,Laikipia,Other industry,Construction,11995
+2022,Rift Valley,Laikipia,Services,Wholesale and retail trade,11738
+2022,Rift Valley,Laikipia,Services,Transport and storage,20061
+2022,Rift Valley,Laikipia,Services,Accommodation and food services,2402
+2022,Rift Valley,Laikipia,Services,Information and communication,2703
+2022,Rift Valley,Laikipia,Services,Financial and insurance activities,3194
+2022,Rift Valley,Laikipia,Services,Real estate activities,7221
+2022,Rift Valley,Laikipia,Services,Professional and technical services,1874
+2022,Rift Valley,Laikipia,Services,Administrative support services,1794
+2022,Rift Valley,Laikipia,Services,Public administration and defence,10872
+2022,Rift Valley,Laikipia,Services,Education,5980
+2022,Rift Valley,Laikipia,Services,Human health and social work,1348
+2022,Rift Valley,Laikipia,Services,Other service activities,2703
+2022,Rift Valley,Nakuru,Primary,"Agriculture, forestry and fishing",187553
+2022,Rift Valley,Nakuru,Primary,Mining and quarrying,1068
+2022,Rift Valley,Nakuru,Manufacturing,Manufacturing,41734
+2022,Rift Valley,Nakuru,Other industry,Electricity supply,49470
+2022,Rift Valley,Nakuru,Other industry,Water supply and waste collection,3453
+2022,Rift Valley,Nakuru,Other industry,Construction,35682
+2022,Rift Valley,Nakuru,Services,Wholesale and retail trade,64117
+2022,Rift Valley,Nakuru,Services,Transport and storage,97186
+2022,Rift Valley,Nakuru,Services,Accommodation and food services,10687
+2022,Rift Valley,Nakuru,Services,Information and communication,10295
+2022,Rift Valley,Nakuru,Services,Financial and insurance activities,20662
+2022,Rift Valley,Nakuru,Services,Real estate activities,32369
+2022,Rift Valley,Nakuru,Services,Professional and technical services,9570
+2022,Rift Valley,Nakuru,Services,Administrative support services,6775
+2022,Rift Valley,Nakuru,Services,Public administration and defence,21484
+2022,Rift Valley,Nakuru,Services,Education,24079
+2022,Rift Valley,Nakuru,Services,Human health and social work,10443
+2022,Rift Valley,Nakuru,Services,Other service activities,13161
+2022,Rift Valley,Narok,Primary,"Agriculture, forestry and fishing",95843
+2022,Rift Valley,Narok,Primary,Mining and quarrying,382
+2022,Rift Valley,Narok,Manufacturing,Manufacturing,9158
+2022,Rift Valley,Narok,Other industry,Electricity supply,193
+2022,Rift Valley,Narok,Other industry,Water supply and waste collection,703
+2022,Rift Valley,Narok,Other industry,Construction,2227
+2022,Rift Valley,Narok,Services,Wholesale and retail trade,7200
+2022,Rift Valley,Narok,Services,Transport and storage,23751
+2022,Rift Valley,Narok,Services,Accommodation and food services,1462
+2022,Rift Valley,Narok,Services,Information and communication,6146
+2022,Rift Valley,Narok,Services,Financial and insurance activities,2039
+2022,Rift Valley,Narok,Services,Real estate activities,10614
+2022,Rift Valley,Narok,Services,Professional and technical services,1721
+2022,Rift Valley,Narok,Services,Administrative support services,1351
+2022,Rift Valley,Narok,Services,Public administration and defence,19715
+2022,Rift Valley,Narok,Services,Education,13306
+2022,Rift Valley,Narok,Services,Human health and social work,6028
+2022,Rift Valley,Narok,Services,Other service activities,3624
+2022,Rift Valley,Kajiado,Primary,"Agriculture, forestry and fishing",20295
+2022,Rift Valley,Kajiado,Primary,Mining and quarrying,5027
+2022,Rift Valley,Kajiado,Manufacturing,Manufacturing,10864
+2022,Rift Valley,Kajiado,Other industry,Electricity supply,6404
+2022,Rift Valley,Kajiado,Other industry,Water supply and waste collection,807
+2022,Rift Valley,Kajiado,Other industry,Construction,19038
+2022,Rift Valley,Kajiado,Services,Wholesale and retail trade,10375
+2022,Rift Valley,Kajiado,Services,Transport and storage,24123
+2022,Rift Valley,Kajiado,Services,Accommodation and food services,4892
+2022,Rift Valley,Kajiado,Services,Information and communication,6945
+2022,Rift Valley,Kajiado,Services,Financial and insurance activities,6064
+2022,Rift Valley,Kajiado,Services,Real estate activities,32850
+2022,Rift Valley,Kajiado,Services,Professional and technical services,5671
+2022,Rift Valley,Kajiado,Services,Administrative support services,3930
+2022,Rift Valley,Kajiado,Services,Public administration and defence,14514
+2022,Rift Valley,Kajiado,Services,Education,7262
+2022,Rift Valley,Kajiado,Services,Human health and social work,5483
+2022,Rift Valley,Kajiado,Services,Other service activities,8876
+2022,Rift Valley,Kericho,Primary,"Agriculture, forestry and fishing",91251
+2022,Rift Valley,Kericho,Primary,Mining and quarrying,263
+2022,Rift Valley,Kericho,Manufacturing,Manufacturing,17596
+2022,Rift Valley,Kericho,Other industry,Electricity supply,1230
+2022,Rift Valley,Kericho,Other industry,Water supply and waste collection,755
+2022,Rift Valley,Kericho,Other industry,Construction,6820
+2022,Rift Valley,Kericho,Services,Wholesale and retail trade,13613
+2022,Rift Valley,Kericho,Services,Transport and storage,20777
+2022,Rift Valley,Kericho,Services,Accommodation and food services,2372
+2022,Rift Valley,Kericho,Services,Information and communication,3148
+2022,Rift Valley,Kericho,Services,Financial and insurance activities,4526
+2022,Rift Valley,Kericho,Services,Real estate activities,8896
+2022,Rift Valley,Kericho,Services,Professional and technical services,2725
+2022,Rift Valley,Kericho,Services,Administrative support services,1715
+2022,Rift Valley,Kericho,Services,Public administration and defence,11092
+2022,Rift Valley,Kericho,Services,Education,12286
+2022,Rift Valley,Kericho,Services,Human health and social work,4148
+2022,Rift Valley,Kericho,Services,Other service activities,3460
+2022,Rift Valley,Bomet,Primary,"Agriculture, forestry and fishing",108106
+2022,Rift Valley,Bomet,Primary,Mining and quarrying,1114
+2022,Rift Valley,Bomet,Manufacturing,Manufacturing,15153
+2022,Rift Valley,Bomet,Other industry,Electricity supply,667
+2022,Rift Valley,Bomet,Other industry,Water supply and waste collection,592
+2022,Rift Valley,Bomet,Other industry,Construction,15513
+2022,Rift Valley,Bomet,Services,Wholesale and retail trade,1552
+2022,Rift Valley,Bomet,Services,Transport and storage,18045
+2022,Rift Valley,Bomet,Services,Accommodation and food services,1169
+2022,Rift Valley,Bomet,Services,Information and communication,1246
+2022,Rift Valley,Bomet,Services,Financial and insurance activities,1231
+2022,Rift Valley,Bomet,Services,Real estate activities,4230
+2022,Rift Valley,Bomet,Services,Professional and technical services,2177
+2022,Rift Valley,Bomet,Services,Administrative support services,1285
+2022,Rift Valley,Bomet,Services,Public administration and defence,11293
+2022,Rift Valley,Bomet,Services,Education,10886
+2022,Rift Valley,Bomet,Services,Human health and social work,3285
+2022,Rift Valley,Bomet,Services,Other service activities,2745
+2022,Western,Kakamega,Primary,"Agriculture, forestry and fishing",100200
+2022,Western,Kakamega,Primary,Mining and quarrying,2590
+2022,Western,Kakamega,Manufacturing,Manufacturing,20702
+2022,Western,Kakamega,Other industry,Electricity supply,532
+2022,Western,Kakamega,Other industry,Water supply and waste collection,1645
+2022,Western,Kakamega,Other industry,Construction,4952
+2022,Western,Kakamega,Services,Wholesale and retail trade,16998
+2022,Western,Kakamega,Services,Transport and storage,28962
+2022,Western,Kakamega,Services,Accommodation and food services,2713
+2022,Western,Kakamega,Services,Information and communication,7157
+2022,Western,Kakamega,Services,Financial and insurance activities,3972
+2022,Western,Kakamega,Services,Real estate activities,17225
+2022,Western,Kakamega,Services,Professional and technical services,4519
+2022,Western,Kakamega,Services,Administrative support services,2980
+2022,Western,Kakamega,Services,Public administration and defence,21395
+2022,Western,Kakamega,Services,Education,27123
+2022,Western,Kakamega,Services,Human health and social work,3211
+2022,Western,Kakamega,Services,Other service activities,6262
+2022,Western,Vihiga,Primary,"Agriculture, forestry and fishing",39119
+2022,Western,Vihiga,Primary,Mining and quarrying,2994
+2022,Western,Vihiga,Manufacturing,Manufacturing,1398
+2022,Western,Vihiga,Other industry,Electricity supply,259
+2022,Western,Vihiga,Other industry,Water supply and waste collection,478
+2022,Western,Vihiga,Other industry,Construction,8394
+2022,Western,Vihiga,Services,Wholesale and retail trade,3830
+2022,Western,Vihiga,Services,Transport and storage,10083
+2022,Western,Vihiga,Services,Accommodation and food services,48
+2022,Western,Vihiga,Services,Information and communication,1010
+2022,Western,Vihiga,Services,Financial and insurance activities,948
+2022,Western,Vihiga,Services,Real estate activities,7538
+2022,Western,Vihiga,Services,Professional and technical services,1556
+2022,Western,Vihiga,Services,Administrative support services,1134
+2022,Western,Vihiga,Services,Public administration and defence,9154
+2022,Western,Vihiga,Services,Education,8324
+2022,Western,Vihiga,Services,Human health and social work,2963
+2022,Western,Vihiga,Services,Other service activities,2286
+2022,Western,Bungoma,Primary,"Agriculture, forestry and fishing",105507
+2022,Western,Bungoma,Primary,Mining and quarrying,545
+2022,Western,Bungoma,Manufacturing,Manufacturing,8374
+2022,Western,Bungoma,Other industry,Electricity supply,820
+2022,Western,Bungoma,Other industry,Water supply and waste collection,1299
+2022,Western,Bungoma,Other industry,Construction,7993
+2022,Western,Bungoma,Services,Wholesale and retail trade,12510
+2022,Western,Bungoma,Services,Transport and storage,38750
+2022,Western,Bungoma,Services,Accommodation and food services,2520
+2022,Western,Bungoma,Services,Information and communication,4646
+2022,Western,Bungoma,Services,Financial and insurance activities,3454
+2022,Western,Bungoma,Services,Real estate activities,11494
+2022,Western,Bungoma,Services,Professional and technical services,3795
+2022,Western,Bungoma,Services,Administrative support services,2310
+2022,Western,Bungoma,Services,Public administration and defence,18948
+2022,Western,Bungoma,Services,Education,21555
+2022,Western,Bungoma,Services,Human health and social work,4352
+2022,Western,Bungoma,Services,Other service activities,5265
+2022,Western,Busia,Primary,"Agriculture, forestry and fishing",37734
+2022,Western,Busia,Primary,Mining and quarrying,529
+2022,Western,Busia,Manufacturing,Manufacturing,5730
+2022,Western,Busia,Other industry,Electricity supply,259
+2022,Western,Busia,Other industry,Water supply and waste collection,600
+2022,Western,Busia,Other industry,Construction,11332
+2022,Western,Busia,Services,Wholesale and retail trade,3197
+2022,Western,Busia,Services,Transport and storage,15500
+2022,Western,Busia,Services,Accommodation and food services,200
+2022,Western,Busia,Services,Information and communication,1276
+2022,Western,Busia,Services,Financial and insurance activities,1593
+2022,Western,Busia,Services,Real estate activities,4997
+2022,Western,Busia,Services,Professional and technical services,1827
+2022,Western,Busia,Services,Administrative support services,1078
+2022,Western,Busia,Services,Public administration and defence,12713
+2022,Western,Busia,Services,Education,10018
+2022,Western,Busia,Services,Human health and social work,3097
+2022,Western,Busia,Services,Other service activities,3475
+2022,Nyanza,Siaya,Primary,"Agriculture, forestry and fishing",51582
+2022,Nyanza,Siaya,Primary,Mining and quarrying,2040
+2022,Nyanza,Siaya,Manufacturing,Manufacturing,3580
+2022,Nyanza,Siaya,Other industry,Electricity supply,292
+2022,Nyanza,Siaya,Other industry,Water supply and waste collection,764
+2022,Nyanza,Siaya,Other industry,Construction,9126
+2022,Nyanza,Siaya,Services,Wholesale and retail trade,1466
+2022,Nyanza,Siaya,Services,Transport and storage,17282
+2022,Nyanza,Siaya,Services,Accommodation and food services,564
+2022,Nyanza,Siaya,Services,Information and communication,2927
+2022,Nyanza,Siaya,Services,Financial and insurance activities,992
+2022,Nyanza,Siaya,Services,Real estate activities,7367
+2022,Nyanza,Siaya,Services,Professional and technical services,2988
+2022,Nyanza,Siaya,Services,Administrative support services,1259
+2022,Nyanza,Siaya,Services,Public administration and defence,10780
+2022,Nyanza,Siaya,Services,Education,13751
+2022,Nyanza,Siaya,Services,Human health and social work,3388
+2022,Nyanza,Siaya,Services,Other service activities,4848
+2022,Nyanza,Kisumu,Primary,"Agriculture, forestry and fishing",49528
+2022,Nyanza,Kisumu,Primary,Mining and quarrying,2938
+2022,Nyanza,Kisumu,Manufacturing,Manufacturing,35694
+2022,Nyanza,Kisumu,Other industry,Electricity supply,5690
+2022,Nyanza,Kisumu,Other industry,Water supply and waste collection,2228
+2022,Nyanza,Kisumu,Other industry,Construction,24044
+2022,Nyanza,Kisumu,Services,Wholesale and retail trade,22528
+2022,Nyanza,Kisumu,Services,Transport and storage,56540
+2022,Nyanza,Kisumu,Services,Accommodation and food services,5379
+2022,Nyanza,Kisumu,Services,Information and communication,5293
+2022,Nyanza,Kisumu,Services,Financial and insurance activities,14975
+2022,Nyanza,Kisumu,Services,Real estate activities,36081
+2022,Nyanza,Kisumu,Services,Professional and technical services,5745
+2022,Nyanza,Kisumu,Services,Administrative support services,3777
+2022,Nyanza,Kisumu,Services,Public administration and defence,14850
+2022,Nyanza,Kisumu,Services,Education,16761
+2022,Nyanza,Kisumu,Services,Human health and social work,5589
+2022,Nyanza,Kisumu,Services,Other service activities,7330
+2022,Nyanza,Homa Bay,Primary,"Agriculture, forestry and fishing",73683
+2022,Nyanza,Homa Bay,Primary,Mining and quarrying,766
+2022,Nyanza,Homa Bay,Manufacturing,Manufacturing,9293
+2022,Nyanza,Homa Bay,Other industry,Electricity supply,247
+2022,Nyanza,Homa Bay,Other industry,Water supply and waste collection,627
+2022,Nyanza,Homa Bay,Other industry,Construction,3512
+2022,Nyanza,Homa Bay,Services,Wholesale and retail trade,5958
+2022,Nyanza,Homa Bay,Services,Transport and storage,21782
+2022,Nyanza,Homa Bay,Services,Accommodation and food services,1477
+2022,Nyanza,Homa Bay,Services,Information and communication,2119
+2022,Nyanza,Homa Bay,Services,Financial and insurance activities,1390
+2022,Nyanza,Homa Bay,Services,Real estate activities,6186
+2022,Nyanza,Homa Bay,Services,Professional and technical services,2951
+2022,Nyanza,Homa Bay,Services,Administrative support services,1562
+2022,Nyanza,Homa Bay,Services,Public administration and defence,14174
+2022,Nyanza,Homa Bay,Services,Education,14476
+2022,Nyanza,Homa Bay,Services,Human health and social work,4546
+2022,Nyanza,Homa Bay,Services,Other service activities,4564
+2022,Nyanza,Migori,Primary,"Agriculture, forestry and fishing",57316
+2022,Nyanza,Migori,Primary,Mining and quarrying,10817
+2022,Nyanza,Migori,Manufacturing,Manufacturing,4951
+2022,Nyanza,Migori,Other industry,Electricity supply,315
+2022,Nyanza,Migori,Other industry,Water supply and waste collection,656
+2022,Nyanza,Migori,Other industry,Construction,1757
+2022,Nyanza,Migori,Services,Wholesale and retail trade,5268
+2022,Nyanza,Migori,Services,Transport and storage,20712
+2022,Nyanza,Migori,Services,Accommodation and food services,1696
+2022,Nyanza,Migori,Services,Information and communication,2426
+2022,Nyanza,Migori,Services,Financial and insurance activities,1447
+2022,Nyanza,Migori,Services,Real estate activities,5760
+2022,Nyanza,Migori,Services,Professional and technical services,2528
+2022,Nyanza,Migori,Services,Administrative support services,1304
+2022,Nyanza,Migori,Services,Public administration and defence,13903
+2022,Nyanza,Migori,Services,Education,15041
+2022,Nyanza,Migori,Services,Human health and social work,3783
+2022,Nyanza,Migori,Services,Other service activities,4130
+2022,Nyanza,Kisii,Primary,"Agriculture, forestry and fishing",100512
+2022,Nyanza,Kisii,Primary,Mining and quarrying,738
+2022,Nyanza,Kisii,Manufacturing,Manufacturing,6250
+2022,Nyanza,Kisii,Other industry,Electricity supply,614
+2022,Nyanza,Kisii,Other industry,Water supply and waste collection,1093
+2022,Nyanza,Kisii,Other industry,Construction,9483
+2022,Nyanza,Kisii,Services,Wholesale and retail trade,12781
+2022,Nyanza,Kisii,Services,Transport and storage,46171
+2022,Nyanza,Kisii,Services,Accommodation and food services,2654
+2022,Nyanza,Kisii,Services,Information and communication,1672
+2022,Nyanza,Kisii,Services,Financial and insurance activities,5657
+2022,Nyanza,Kisii,Services,Real estate activities,10994
+2022,Nyanza,Kisii,Services,Professional and technical services,3671
+2022,Nyanza,Kisii,Services,Administrative support services,2495
+2022,Nyanza,Kisii,Services,Public administration and defence,15357
+2022,Nyanza,Kisii,Services,Education,18617
+2022,Nyanza,Kisii,Services,Human health and social work,5678
+2022,Nyanza,Kisii,Services,Other service activities,4002
+2022,Nyanza,Nyamira,Primary,"Agriculture, forestry and fishing",70509
+2022,Nyanza,Nyamira,Primary,Mining and quarrying,2472
+2022,Nyanza,Nyamira,Manufacturing,Manufacturing,7401
+2022,Nyanza,Nyamira,Other industry,Electricity supply,409
+2022,Nyanza,Nyamira,Other industry,Water supply and waste collection,478
+2022,Nyanza,Nyamira,Other industry,Construction,5544
+2022,Nyanza,Nyamira,Services,Wholesale and retail trade,5727
+2022,Nyanza,Nyamira,Services,Transport and storage,18653
+2022,Nyanza,Nyamira,Services,Accommodation and food services,1555
+2022,Nyanza,Nyamira,Services,Information and communication,1463
+2022,Nyanza,Nyamira,Services,Financial and insurance activities,901
+2022,Nyanza,Nyamira,Services,Real estate activities,5353
+2022,Nyanza,Nyamira,Services,Professional and technical services,1266
+2022,Nyanza,Nyamira,Services,Administrative support services,1045
+2022,Nyanza,Nyamira,Services,Public administration and defence,8865
+2022,Nyanza,Nyamira,Services,Education,7185
+2022,Nyanza,Nyamira,Services,Human health and social work,4346
+2022,Nyanza,Nyamira,Services,Other service activities,1498
+2022,Nairobi,Nairobi City,Primary,"Agriculture, forestry and fishing",6973
+2022,Nairobi,Nairobi City,Primary,Mining and quarrying,1356
+2022,Nairobi,Nairobi City,Manufacturing,Manufacturing,389020
+2022,Nairobi,Nairobi City,Other industry,Electricity supply,26929
+2022,Nairobi,Nairobi City,Other industry,Water supply and waste collection,18284
+2022,Nairobi,Nairobi City,Other industry,Construction,387745
+2022,Nairobi,Nairobi City,Services,Wholesale and retail trade,498332
+2022,Nairobi,Nairobi City,Services,Transport and storage,496977
+2022,Nairobi,Nairobi City,Services,Accommodation and food services,31700
+2022,Nairobi,Nairobi City,Services,Information and communication,149430
+2022,Nairobi,Nairobi City,Services,Financial and insurance activities,767466
+2022,Nairobi,Nairobi City,Services,Real estate activities,566074
+2022,Nairobi,Nairobi City,Services,Professional and technical services,43669
+2022,Nairobi,Nairobi City,Services,Administrative support services,34481
+2022,Nairobi,Nairobi City,Services,Public administration and defence,58460
+2022,Nairobi,Nairobi City,Services,Education,52506
+2022,Nairobi,Nairobi City,Services,Human health and social work,41917
+2022,Nairobi,Nairobi City,Services,Other service activities,61558
+2023,Coast,Mombasa,Primary,"Agriculture, forestry and fishing",4786
+2023,Coast,Mombasa,Primary,Mining and quarrying,1941
+2023,Coast,Mombasa,Manufacturing,Manufacturing,113781
+2023,Coast,Mombasa,Other industry,Electricity supply,18490
+2023,Coast,Mombasa,Other industry,Water supply and waste collection,1640
+2023,Coast,Mombasa,Other industry,Construction,86160
+2023,Coast,Mombasa,Services,Wholesale and retail trade,75136
+2023,Coast,Mombasa,Services,Transport and storage,143967
+2023,Coast,Mombasa,Services,Accommodation and food services,18340
+2023,Coast,Mombasa,Services,Information and communication,17288
+2023,Coast,Mombasa,Services,Financial and insurance activities,67573
+2023,Coast,Mombasa,Services,Real estate activities,68705
+2023,Coast,Mombasa,Services,Professional and technical services,9107
+2023,Coast,Mombasa,Services,Administrative support services,7770
+2023,Coast,Mombasa,Services,Public administration and defence,23067
+2023,Coast,Mombasa,Services,Education,9428
+2023,Coast,Mombasa,Services,Human health and social work,11436
+2023,Coast,Mombasa,Services,Other service activities,14207
+2023,Coast,Kwale,Primary,"Agriculture, forestry and fishing",51543
+2023,Coast,Kwale,Primary,Mining and quarrying,14422
+2023,Coast,Kwale,Manufacturing,Manufacturing,7798
+2023,Coast,Kwale,Other industry,Electricity supply,3109
+2023,Coast,Kwale,Other industry,Water supply and waste collection,694
+2023,Coast,Kwale,Other industry,Construction,6848
+2023,Coast,Kwale,Services,Wholesale and retail trade,2511
+2023,Coast,Kwale,Services,Transport and storage,18794
+2023,Coast,Kwale,Services,Accommodation and food services,6783
+2023,Coast,Kwale,Services,Information and communication,2818
+2023,Coast,Kwale,Services,Financial and insurance activities,2146
+2023,Coast,Kwale,Services,Real estate activities,12344
+2023,Coast,Kwale,Services,Professional and technical services,2110
+2023,Coast,Kwale,Services,Administrative support services,1388
+2023,Coast,Kwale,Services,Public administration and defence,15238
+2023,Coast,Kwale,Services,Education,7948
+2023,Coast,Kwale,Services,Human health and social work,4374
+2023,Coast,Kwale,Services,Other service activities,3861
+2023,Coast,Kilifi,Primary,"Agriculture, forestry and fishing",59197
+2023,Coast,Kilifi,Primary,Mining and quarrying,5597
+2023,Coast,Kilifi,Manufacturing,Manufacturing,51320
+2023,Coast,Kilifi,Other industry,Electricity supply,8392
+2023,Coast,Kilifi,Other industry,Water supply and waste collection,2331
+2023,Coast,Kilifi,Other industry,Construction,3336
+2023,Coast,Kilifi,Services,Wholesale and retail trade,14820
+2023,Coast,Kilifi,Services,Transport and storage,49721
+2023,Coast,Kilifi,Services,Accommodation and food services,6257
+2023,Coast,Kilifi,Services,Information and communication,7767
+2023,Coast,Kilifi,Services,Financial and insurance activities,5455
+2023,Coast,Kilifi,Services,Real estate activities,24402
+2023,Coast,Kilifi,Services,Professional and technical services,4794
+2023,Coast,Kilifi,Services,Administrative support services,3148
+2023,Coast,Kilifi,Services,Public administration and defence,20241
+2023,Coast,Kilifi,Services,Education,13922
+2023,Coast,Kilifi,Services,Human health and social work,6197
+2023,Coast,Kilifi,Services,Other service activities,8017
+2023,Coast,Tana River,Primary,"Agriculture, forestry and fishing",14650
+2023,Coast,Tana River,Primary,Mining and quarrying,95
+2023,Coast,Tana River,Manufacturing,Manufacturing,926
+2023,Coast,Tana River,Other industry,Electricity supply,88
+2023,Coast,Tana River,Other industry,Water supply and waste collection,185
+2023,Coast,Tana River,Other industry,Construction,261
+2023,Coast,Tana River,Services,Wholesale and retail trade,1840
+2023,Coast,Tana River,Services,Transport and storage,4763
+2023,Coast,Tana River,Services,Accommodation and food services,64
+2023,Coast,Tana River,Services,Information and communication,1050
+2023,Coast,Tana River,Services,Financial and insurance activities,434
+2023,Coast,Tana River,Services,Real estate activities,2447
+2023,Coast,Tana River,Services,Professional and technical services,419
+2023,Coast,Tana River,Services,Administrative support services,487
+2023,Coast,Tana River,Services,Public administration and defence,10726
+2023,Coast,Tana River,Services,Education,3772
+2023,Coast,Tana River,Services,Human health and social work,611
+2023,Coast,Tana River,Services,Other service activities,862
+2023,Coast,Lamu,Primary,"Agriculture, forestry and fishing",17377
+2023,Coast,Lamu,Primary,Mining and quarrying,211
+2023,Coast,Lamu,Manufacturing,Manufacturing,1415
+2023,Coast,Lamu,Other industry,Electricity supply,241
+2023,Coast,Lamu,Other industry,Water supply and waste collection,91
+2023,Coast,Lamu,Other industry,Construction,232
+2023,Coast,Lamu,Services,Wholesale and retail trade,3430
+2023,Coast,Lamu,Services,Transport and storage,10970
+2023,Coast,Lamu,Services,Accommodation and food services,442
+2023,Coast,Lamu,Services,Information and communication,920
+2023,Coast,Lamu,Services,Financial and insurance activities,603
+2023,Coast,Lamu,Services,Real estate activities,2580
+2023,Coast,Lamu,Services,Professional and technical services,477
+2023,Coast,Lamu,Services,Administrative support services,408
+2023,Coast,Lamu,Services,Public administration and defence,6134
+2023,Coast,Lamu,Services,Education,1595
+2023,Coast,Lamu,Services,Human health and social work,1751
+2023,Coast,Lamu,Services,Other service activities,911
+2023,Coast,Taita/Taveta,Primary,"Agriculture, forestry and fishing",21142
+2023,Coast,Taita/Taveta,Primary,Mining and quarrying,1221
+2023,Coast,Taita/Taveta,Manufacturing,Manufacturing,2985
+2023,Coast,Taita/Taveta,Other industry,Electricity supply,761
+2023,Coast,Taita/Taveta,Other industry,Water supply and waste collection,707
+2023,Coast,Taita/Taveta,Other industry,Construction,4567
+2023,Coast,Taita/Taveta,Services,Wholesale and retail trade,16130
+2023,Coast,Taita/Taveta,Services,Transport and storage,10352
+2023,Coast,Taita/Taveta,Services,Accommodation and food services,1897
+2023,Coast,Taita/Taveta,Services,Information and communication,1789
+2023,Coast,Taita/Taveta,Services,Financial and insurance activities,1553
+2023,Coast,Taita/Taveta,Services,Real estate activities,5954
+2023,Coast,Taita/Taveta,Services,Professional and technical services,1424
+2023,Coast,Taita/Taveta,Services,Administrative support services,1289
+2023,Coast,Taita/Taveta,Services,Public administration and defence,10563
+2023,Coast,Taita/Taveta,Services,Education,3878
+2023,Coast,Taita/Taveta,Services,Human health and social work,824
+2023,Coast,Taita/Taveta,Services,Other service activities,2147
+2023,North Eastern,Garissa,Primary,"Agriculture, forestry and fishing",23917
+2023,North Eastern,Garissa,Primary,Mining and quarrying,938
+2023,North Eastern,Garissa,Manufacturing,Manufacturing,1472
+2023,North Eastern,Garissa,Other industry,Electricity supply,1329
+2023,North Eastern,Garissa,Other industry,Water supply and waste collection,861
+2023,North Eastern,Garissa,Other industry,Construction,3226
+2023,North Eastern,Garissa,Services,Wholesale and retail trade,7338
+2023,North Eastern,Garissa,Services,Transport and storage,3775
+2023,North Eastern,Garissa,Services,Accommodation and food services,870
+2023,North Eastern,Garissa,Services,Information and communication,1039
+2023,North Eastern,Garissa,Services,Financial and insurance activities,1516
+2023,North Eastern,Garissa,Services,Real estate activities,4932
+2023,North Eastern,Garissa,Services,Professional and technical services,315
+2023,North Eastern,Garissa,Services,Administrative support services,634
+2023,North Eastern,Garissa,Services,Public administration and defence,12496
+2023,North Eastern,Garissa,Services,Education,4306
+2023,North Eastern,Garissa,Services,Human health and social work,3885
+2023,North Eastern,Garissa,Services,Other service activities,1433
+2023,North Eastern,Wajir,Primary,"Agriculture, forestry and fishing",22677
+2023,North Eastern,Wajir,Primary,Mining and quarrying,755
+2023,North Eastern,Wajir,Manufacturing,Manufacturing,1409
+2023,North Eastern,Wajir,Other industry,Electricity supply,152
+2023,North Eastern,Wajir,Other industry,Water supply and waste collection,315
+2023,North Eastern,Wajir,Other industry,Construction,6797
+2023,North Eastern,Wajir,Services,Wholesale and retail trade,1365
+2023,North Eastern,Wajir,Services,Transport and storage,5210
+2023,North Eastern,Wajir,Services,Accommodation and food services,74
+2023,North Eastern,Wajir,Services,Information and communication,461
+2023,North Eastern,Wajir,Services,Financial and insurance activities,596
+2023,North Eastern,Wajir,Services,Real estate activities,2068
+2023,North Eastern,Wajir,Services,Professional and technical services,272
+2023,North Eastern,Wajir,Services,Administrative support services,347
+2023,North Eastern,Wajir,Services,Public administration and defence,17096
+2023,North Eastern,Wajir,Services,Education,5198
+2023,North Eastern,Wajir,Services,Human health and social work,3909
+2023,North Eastern,Wajir,Services,Other service activities,1064
+2023,North Eastern,Mandera,Primary,"Agriculture, forestry and fishing",23943
+2023,North Eastern,Mandera,Primary,Mining and quarrying,298
+2023,North Eastern,Mandera,Manufacturing,Manufacturing,1524
+2023,North Eastern,Mandera,Other industry,Electricity supply,192
+2023,North Eastern,Mandera,Other industry,Water supply and waste collection,311
+2023,North Eastern,Mandera,Other industry,Construction,5533
+2023,North Eastern,Mandera,Services,Wholesale and retail trade,1894
+2023,North Eastern,Mandera,Services,Transport and storage,3082
+2023,North Eastern,Mandera,Services,Accommodation and food services,197
+2023,North Eastern,Mandera,Services,Information and communication,935
+2023,North Eastern,Mandera,Services,Financial and insurance activities,1168
+2023,North Eastern,Mandera,Services,Real estate activities,4195
+2023,North Eastern,Mandera,Services,Professional and technical services,255
+2023,North Eastern,Mandera,Services,Administrative support services,455
+2023,North Eastern,Mandera,Services,Public administration and defence,17510
+2023,North Eastern,Mandera,Services,Education,6928
+2023,North Eastern,Mandera,Services,Human health and social work,4498
+2023,North Eastern,Mandera,Services,Other service activities,1228
+2023,Eastern,Marsabit,Primary,"Agriculture, forestry and fishing",20661
+2023,Eastern,Marsabit,Primary,Mining and quarrying,121
+2023,Eastern,Marsabit,Manufacturing,Manufacturing,823
+2023,Eastern,Marsabit,Other industry,Electricity supply,17669
+2023,Eastern,Marsabit,Other industry,Water supply and waste collection,150
+2023,Eastern,Marsabit,Other industry,Construction,17078
+2023,Eastern,Marsabit,Services,Wholesale and retail trade,2181
+2023,Eastern,Marsabit,Services,Transport and storage,3784
+2023,Eastern,Marsabit,Services,Accommodation and food services,270
+2023,Eastern,Marsabit,Services,Information and communication,963
+2023,Eastern,Marsabit,Services,Financial and insurance activities,1107
+2023,Eastern,Marsabit,Services,Real estate activities,2630
+2023,Eastern,Marsabit,Services,Professional and technical services,396
+2023,Eastern,Marsabit,Services,Administrative support services,560
+2023,Eastern,Marsabit,Services,Public administration and defence,10528
+2023,Eastern,Marsabit,Services,Education,3008
+2023,Eastern,Marsabit,Services,Human health and social work,2746
+2023,Eastern,Marsabit,Services,Other service activities,1195
+2023,Eastern,Isiolo,Primary,"Agriculture, forestry and fishing",6944
+2023,Eastern,Isiolo,Primary,Mining and quarrying,67
+2023,Eastern,Isiolo,Manufacturing,Manufacturing,650
+2023,Eastern,Isiolo,Other industry,Electricity supply,195
+2023,Eastern,Isiolo,Other industry,Water supply and waste collection,280
+2023,Eastern,Isiolo,Other industry,Construction,4083
+2023,Eastern,Isiolo,Services,Wholesale and retail trade,3776
+2023,Eastern,Isiolo,Services,Transport and storage,2559
+2023,Eastern,Isiolo,Services,Accommodation and food services,786
+2023,Eastern,Isiolo,Services,Information and communication,801
+2023,Eastern,Isiolo,Services,Financial and insurance activities,746
+2023,Eastern,Isiolo,Services,Real estate activities,2100
+2023,Eastern,Isiolo,Services,Professional and technical services,533
+2023,Eastern,Isiolo,Services,Administrative support services,796
+2023,Eastern,Isiolo,Services,Public administration and defence,7983
+2023,Eastern,Isiolo,Services,Education,1759
+2023,Eastern,Isiolo,Services,Human health and social work,2058
+2023,Eastern,Isiolo,Services,Other service activities,1057
+2023,Eastern,Meru,Primary,"Agriculture, forestry and fishing",267611
+2023,Eastern,Meru,Primary,Mining and quarrying,5281
+2023,Eastern,Meru,Manufacturing,Manufacturing,22826
+2023,Eastern,Meru,Other industry,Electricity supply,1461
+2023,Eastern,Meru,Other industry,Water supply and waste collection,1024
+2023,Eastern,Meru,Other industry,Construction,10277
+2023,Eastern,Meru,Services,Wholesale and retail trade,13454
+2023,Eastern,Meru,Services,Transport and storage,55868
+2023,Eastern,Meru,Services,Accommodation and food services,1352
+2023,Eastern,Meru,Services,Information and communication,4990
+2023,Eastern,Meru,Services,Financial and insurance activities,12062
+2023,Eastern,Meru,Services,Real estate activities,24575
+2023,Eastern,Meru,Services,Professional and technical services,5831
+2023,Eastern,Meru,Services,Administrative support services,3474
+2023,Eastern,Meru,Services,Public administration and defence,18373
+2023,Eastern,Meru,Services,Education,14691
+2023,Eastern,Meru,Services,Human health and social work,5528
+2023,Eastern,Meru,Services,Other service activities,8074
+2023,Eastern,Tharaka-Nithi,Primary,"Agriculture, forestry and fishing",32200
+2023,Eastern,Tharaka-Nithi,Primary,Mining and quarrying,308
+2023,Eastern,Tharaka-Nithi,Manufacturing,Manufacturing,3481
+2023,Eastern,Tharaka-Nithi,Other industry,Electricity supply,328
+2023,Eastern,Tharaka-Nithi,Other industry,Water supply and waste collection,342
+2023,Eastern,Tharaka-Nithi,Other industry,Construction,7352
+2023,Eastern,Tharaka-Nithi,Services,Wholesale and retail trade,2060
+2023,Eastern,Tharaka-Nithi,Services,Transport and storage,10707
+2023,Eastern,Tharaka-Nithi,Services,Accommodation and food services,2065
+2023,Eastern,Tharaka-Nithi,Services,Information and communication,1960
+2023,Eastern,Tharaka-Nithi,Services,Financial and insurance activities,1168
+2023,Eastern,Tharaka-Nithi,Services,Real estate activities,3145
+2023,Eastern,Tharaka-Nithi,Services,Professional and technical services,1577
+2023,Eastern,Tharaka-Nithi,Services,Administrative support services,1070
+2023,Eastern,Tharaka-Nithi,Services,Public administration and defence,8749
+2023,Eastern,Tharaka-Nithi,Services,Education,8470
+2023,Eastern,Tharaka-Nithi,Services,Human health and social work,2942
+2023,Eastern,Tharaka-Nithi,Services,Other service activities,1668
+2023,Eastern,Embu,Primary,"Agriculture, forestry and fishing",51156
+2023,Eastern,Embu,Primary,Mining and quarrying,381
+2023,Eastern,Embu,Manufacturing,Manufacturing,4732
+2023,Eastern,Embu,Other industry,Electricity supply,14656
+2023,Eastern,Embu,Other industry,Water supply and waste collection,1309
+2023,Eastern,Embu,Other industry,Construction,18179
+2023,Eastern,Embu,Services,Wholesale and retail trade,13164
+2023,Eastern,Embu,Services,Transport and storage,43914
+2023,Eastern,Embu,Services,Accommodation and food services,2477
+2023,Eastern,Embu,Services,Information and communication,2877
+2023,Eastern,Embu,Services,Financial and insurance activities,4634
+2023,Eastern,Embu,Services,Real estate activities,9034
+2023,Eastern,Embu,Services,Professional and technical services,2555
+2023,Eastern,Embu,Services,Administrative support services,1782
+2023,Eastern,Embu,Services,Public administration and defence,10875
+2023,Eastern,Embu,Services,Education,6612
+2023,Eastern,Embu,Services,Human health and social work,3533
+2023,Eastern,Embu,Services,Other service activities,3234
+2023,Eastern,Kitui,Primary,"Agriculture, forestry and fishing",58025
+2023,Eastern,Kitui,Primary,Mining and quarrying,1091
+2023,Eastern,Kitui,Manufacturing,Manufacturing,4559
+2023,Eastern,Kitui,Other industry,Electricity supply,480
+2023,Eastern,Kitui,Other industry,Water supply and waste collection,1080
+2023,Eastern,Kitui,Other industry,Construction,4879
+2023,Eastern,Kitui,Services,Wholesale and retail trade,8557
+2023,Eastern,Kitui,Services,Transport and storage,33148
+2023,Eastern,Kitui,Services,Accommodation and food services,2699
+2023,Eastern,Kitui,Services,Information and communication,3777
+2023,Eastern,Kitui,Services,Financial and insurance activities,2711
+2023,Eastern,Kitui,Services,Real estate activities,9203
+2023,Eastern,Kitui,Services,Professional and technical services,2973
+2023,Eastern,Kitui,Services,Administrative support services,2159
+2023,Eastern,Kitui,Services,Public administration and defence,18336
+2023,Eastern,Kitui,Services,Education,13192
+2023,Eastern,Kitui,Services,Human health and social work,6071
+2023,Eastern,Kitui,Services,Other service activities,5105
+2023,Eastern,Machakos,Primary,"Agriculture, forestry and fishing",78072
+2023,Eastern,Machakos,Primary,Mining and quarrying,16187
+2023,Eastern,Machakos,Manufacturing,Manufacturing,87508
+2023,Eastern,Machakos,Other industry,Electricity supply,12082
+2023,Eastern,Machakos,Other industry,Water supply and waste collection,1352
+2023,Eastern,Machakos,Other industry,Construction,37228
+2023,Eastern,Machakos,Services,Wholesale and retail trade,41087
+2023,Eastern,Machakos,Services,Transport and storage,46559
+2023,Eastern,Machakos,Services,Accommodation and food services,6046
+2023,Eastern,Machakos,Services,Information and communication,9959
+2023,Eastern,Machakos,Services,Financial and insurance activities,8995
+2023,Eastern,Machakos,Services,Real estate activities,37982
+2023,Eastern,Machakos,Services,Professional and technical services,8394
+2023,Eastern,Machakos,Services,Administrative support services,5448
+2023,Eastern,Machakos,Services,Public administration and defence,19151
+2023,Eastern,Machakos,Services,Education,16774
+2023,Eastern,Machakos,Services,Human health and social work,7030
+2023,Eastern,Machakos,Services,Other service activities,10260
+2023,Eastern,Makueni,Primary,"Agriculture, forestry and fishing",38831
+2023,Eastern,Makueni,Primary,Mining and quarrying,1071
+2023,Eastern,Makueni,Manufacturing,Manufacturing,5398
+2023,Eastern,Makueni,Other industry,Electricity supply,787
+2023,Eastern,Makueni,Other industry,Water supply and waste collection,675
+2023,Eastern,Makueni,Other industry,Construction,6980
+2023,Eastern,Makueni,Services,Wholesale and retail trade,13673
+2023,Eastern,Makueni,Services,Transport and storage,23986
+2023,Eastern,Makueni,Services,Accommodation and food services,2787
+2023,Eastern,Makueni,Services,Information and communication,2824
+2023,Eastern,Makueni,Services,Financial and insurance activities,2017
+2023,Eastern,Makueni,Services,Real estate activities,7079
+2023,Eastern,Makueni,Services,Professional and technical services,3448
+2023,Eastern,Makueni,Services,Administrative support services,2186
+2023,Eastern,Makueni,Services,Public administration and defence,15626
+2023,Eastern,Makueni,Services,Education,10910
+2023,Eastern,Makueni,Services,Human health and social work,5733
+2023,Eastern,Makueni,Services,Other service activities,5498
+2023,Central,Nyandarua,Primary,"Agriculture, forestry and fishing",140974
+2023,Central,Nyandarua,Primary,Mining and quarrying,1190
+2023,Central,Nyandarua,Manufacturing,Manufacturing,2939
+2023,Central,Nyandarua,Other industry,Electricity supply,941
+2023,Central,Nyandarua,Other industry,Water supply and waste collection,406
+2023,Central,Nyandarua,Other industry,Construction,1036
+2023,Central,Nyandarua,Services,Wholesale and retail trade,2768
+2023,Central,Nyandarua,Services,Transport and storage,13724
+2023,Central,Nyandarua,Services,Accommodation and food services,2359
+2023,Central,Nyandarua,Services,Information and communication,1549
+2023,Central,Nyandarua,Services,Financial and insurance activities,2091
+2023,Central,Nyandarua,Services,Real estate activities,6093
+2023,Central,Nyandarua,Services,Professional and technical services,2590
+2023,Central,Nyandarua,Services,Administrative support services,1616
+2023,Central,Nyandarua,Services,Public administration and defence,11115
+2023,Central,Nyandarua,Services,Education,6490
+2023,Central,Nyandarua,Services,Human health and social work,2165
+2023,Central,Nyandarua,Services,Other service activities,2667
+2023,Central,Nyeri,Primary,"Agriculture, forestry and fishing",96742
+2023,Central,Nyeri,Primary,Mining and quarrying,3763
+2023,Central,Nyeri,Manufacturing,Manufacturing,13750
+2023,Central,Nyeri,Other industry,Electricity supply,1847
+2023,Central,Nyeri,Other industry,Water supply and waste collection,2214
+2023,Central,Nyeri,Other industry,Construction,3095
+2023,Central,Nyeri,Services,Wholesale and retail trade,26559
+2023,Central,Nyeri,Services,Transport and storage,39855
+2023,Central,Nyeri,Services,Accommodation and food services,3436
+2023,Central,Nyeri,Services,Information and communication,6745
+2023,Central,Nyeri,Services,Financial and insurance activities,10931
+2023,Central,Nyeri,Services,Real estate activities,15449
+2023,Central,Nyeri,Services,Professional and technical services,4662
+2023,Central,Nyeri,Services,Administrative support services,3903
+2023,Central,Nyeri,Services,Public administration and defence,12076
+2023,Central,Nyeri,Services,Education,11060
+2023,Central,Nyeri,Services,Human health and social work,5425
+2023,Central,Nyeri,Services,Other service activities,4673
+2023,Central,Kirinyaga,Primary,"Agriculture, forestry and fishing",70819
+2023,Central,Kirinyaga,Primary,Mining and quarrying,2392
+2023,Central,Kirinyaga,Manufacturing,Manufacturing,8741
+2023,Central,Kirinyaga,Other industry,Electricity supply,1005
+2023,Central,Kirinyaga,Other industry,Water supply and waste collection,593
+2023,Central,Kirinyaga,Other industry,Construction,1047
+2023,Central,Kirinyaga,Services,Wholesale and retail trade,10317
+2023,Central,Kirinyaga,Services,Transport and storage,24100
+2023,Central,Kirinyaga,Services,Accommodation and food services,7673
+2023,Central,Kirinyaga,Services,Information and communication,3506
+2023,Central,Kirinyaga,Services,Financial and insurance activities,3328
+2023,Central,Kirinyaga,Services,Real estate activities,10245
+2023,Central,Kirinyaga,Services,Professional and technical services,3550
+2023,Central,Kirinyaga,Services,Administrative support services,1872
+2023,Central,Kirinyaga,Services,Public administration and defence,10456
+2023,Central,Kirinyaga,Services,Education,6320
+2023,Central,Kirinyaga,Services,Human health and social work,4766
+2023,Central,Kirinyaga,Services,Other service activities,4006
+2023,Central,Murang'a,Primary,"Agriculture, forestry and fishing",120466
+2023,Central,Murang'a,Primary,Mining and quarrying,3740
+2023,Central,Murang'a,Manufacturing,Manufacturing,11826
+2023,Central,Murang'a,Other industry,Electricity supply,3374
+2023,Central,Murang'a,Other industry,Water supply and waste collection,1230
+2023,Central,Murang'a,Other industry,Construction,16944
+2023,Central,Murang'a,Services,Wholesale and retail trade,7612
+2023,Central,Murang'a,Services,Transport and storage,26366
+2023,Central,Murang'a,Services,Accommodation and food services,4041
+2023,Central,Murang'a,Services,Information and communication,4291
+2023,Central,Murang'a,Services,Financial and insurance activities,4308
+2023,Central,Murang'a,Services,Real estate activities,13999
+2023,Central,Murang'a,Services,Professional and technical services,5127
+2023,Central,Murang'a,Services,Administrative support services,3156
+2023,Central,Murang'a,Services,Public administration and defence,14320
+2023,Central,Murang'a,Services,Education,10924
+2023,Central,Murang'a,Services,Human health and social work,5696
+2023,Central,Murang'a,Services,Other service activities,5512
+2023,Central,Kiambu,Primary,"Agriculture, forestry and fishing",112777
+2023,Central,Kiambu,Primary,Mining and quarrying,6903
+2023,Central,Kiambu,Manufacturing,Manufacturing,94829
+2023,Central,Kiambu,Other industry,Electricity supply,14090
+2023,Central,Kiambu,Other industry,Water supply and waste collection,6232
+2023,Central,Kiambu,Other industry,Construction,127897
+2023,Central,Kiambu,Services,Wholesale and retail trade,43410
+2023,Central,Kiambu,Services,Transport and storage,99168
+2023,Central,Kiambu,Services,Accommodation and food services,8617
+2023,Central,Kiambu,Services,Information and communication,16992
+2023,Central,Kiambu,Services,Financial and insurance activities,27229
+2023,Central,Kiambu,Services,Real estate activities,70473
+2023,Central,Kiambu,Services,Professional and technical services,22653
+2023,Central,Kiambu,Services,Administrative support services,15656
+2023,Central,Kiambu,Services,Public administration and defence,27325
+2023,Central,Kiambu,Services,Education,37129
+2023,Central,Kiambu,Services,Human health and social work,13509
+2023,Central,Kiambu,Services,Other service activities,26012
+2023,Rift Valley,Turkana,Primary,"Agriculture, forestry and fishing",57560
+2023,Rift Valley,Turkana,Primary,Mining and quarrying,161
+2023,Rift Valley,Turkana,Manufacturing,Manufacturing,2985
+2023,Rift Valley,Turkana,Other industry,Electricity supply,186
+2023,Rift Valley,Turkana,Other industry,Water supply and waste collection,427
+2023,Rift Valley,Turkana,Other industry,Construction,7120
+2023,Rift Valley,Turkana,Services,Wholesale and retail trade,7610
+2023,Rift Valley,Turkana,Services,Transport and storage,30759
+2023,Rift Valley,Turkana,Services,Accommodation and food services,565
+2023,Rift Valley,Turkana,Services,Information and communication,1174
+2023,Rift Valley,Turkana,Services,Financial and insurance activities,1798
+2023,Rift Valley,Turkana,Services,Real estate activities,9003
+2023,Rift Valley,Turkana,Services,Professional and technical services,692
+2023,Rift Valley,Turkana,Services,Administrative support services,1044
+2023,Rift Valley,Turkana,Services,Public administration and defence,23297
+2023,Rift Valley,Turkana,Services,Education,7372
+2023,Rift Valley,Turkana,Services,Human health and social work,2297
+2023,Rift Valley,Turkana,Services,Other service activities,2029
+2023,Rift Valley,West Pokot,Primary,"Agriculture, forestry and fishing",41661
+2023,Rift Valley,West Pokot,Primary,Mining and quarrying,4758
+2023,Rift Valley,West Pokot,Manufacturing,Manufacturing,1112
+2023,Rift Valley,West Pokot,Other industry,Electricity supply,5245
+2023,Rift Valley,West Pokot,Other industry,Water supply and waste collection,310
+2023,Rift Valley,West Pokot,Other industry,Construction,960
+2023,Rift Valley,West Pokot,Services,Wholesale and retail trade,3524
+2023,Rift Valley,West Pokot,Services,Transport and storage,19298
+2023,Rift Valley,West Pokot,Services,Accommodation and food services,610
+2023,Rift Valley,West Pokot,Services,Information and communication,967
+2023,Rift Valley,West Pokot,Services,Financial and insurance activities,451
+2023,Rift Valley,West Pokot,Services,Real estate activities,2367
+2023,Rift Valley,West Pokot,Services,Professional and technical services,433
+2023,Rift Valley,West Pokot,Services,Administrative support services,536
+2023,Rift Valley,West Pokot,Services,Public administration and defence,11275
+2023,Rift Valley,West Pokot,Services,Education,9084
+2023,Rift Valley,West Pokot,Services,Human health and social work,2513
+2023,Rift Valley,West Pokot,Services,Other service activities,1087
+2023,Rift Valley,Samburu,Primary,"Agriculture, forestry and fishing",7647
+2023,Rift Valley,Samburu,Primary,Mining and quarrying,80
+2023,Rift Valley,Samburu,Manufacturing,Manufacturing,1456
+2023,Rift Valley,Samburu,Other industry,Electricity supply,92
+2023,Rift Valley,Samburu,Other industry,Water supply and waste collection,156
+2023,Rift Valley,Samburu,Other industry,Construction,1455
+2023,Rift Valley,Samburu,Services,Wholesale and retail trade,2978
+2023,Rift Valley,Samburu,Services,Transport and storage,3399
+2023,Rift Valley,Samburu,Services,Accommodation and food services,2374
+2023,Rift Valley,Samburu,Services,Information and communication,457
+2023,Rift Valley,Samburu,Services,Financial and insurance activities,597
+2023,Rift Valley,Samburu,Services,Real estate activities,2988
+2023,Rift Valley,Samburu,Services,Professional and technical services,387
+2023,Rift Valley,Samburu,Services,Administrative support services,774
+2023,Rift Valley,Samburu,Services,Public administration and defence,10038
+2023,Rift Valley,Samburu,Services,Education,3094
+2023,Rift Valley,Samburu,Services,Human health and social work,821
+2023,Rift Valley,Samburu,Services,Other service activities,747
+2023,Rift Valley,Trans Nzoia,Primary,"Agriculture, forestry and fishing",93303
+2023,Rift Valley,Trans Nzoia,Primary,Mining and quarrying,458
+2023,Rift Valley,Trans Nzoia,Manufacturing,Manufacturing,6687
+2023,Rift Valley,Trans Nzoia,Other industry,Electricity supply,811
+2023,Rift Valley,Trans Nzoia,Other industry,Water supply and waste collection,784
+2023,Rift Valley,Trans Nzoia,Other industry,Construction,5798
+2023,Rift Valley,Trans Nzoia,Services,Wholesale and retail trade,21580
+2023,Rift Valley,Trans Nzoia,Services,Transport and storage,39785
+2023,Rift Valley,Trans Nzoia,Services,Accommodation and food services,3372
+2023,Rift Valley,Trans Nzoia,Services,Information and communication,6306
+2023,Rift Valley,Trans Nzoia,Services,Financial and insurance activities,4406
+2023,Rift Valley,Trans Nzoia,Services,Real estate activities,11308
+2023,Rift Valley,Trans Nzoia,Services,Professional and technical services,2656
+2023,Rift Valley,Trans Nzoia,Services,Administrative support services,1643
+2023,Rift Valley,Trans Nzoia,Services,Public administration and defence,12312
+2023,Rift Valley,Trans Nzoia,Services,Education,10859
+2023,Rift Valley,Trans Nzoia,Services,Human health and social work,3641
+2023,Rift Valley,Trans Nzoia,Services,Other service activities,4945
+2023,Rift Valley,Uasin Gishu,Primary,"Agriculture, forestry and fishing",94226
+2023,Rift Valley,Uasin Gishu,Primary,Mining and quarrying,1197
+2023,Rift Valley,Uasin Gishu,Manufacturing,Manufacturing,14463
+2023,Rift Valley,Uasin Gishu,Other industry,Electricity supply,5572
+2023,Rift Valley,Uasin Gishu,Other industry,Water supply and waste collection,1961
+2023,Rift Valley,Uasin Gishu,Other industry,Construction,16041
+2023,Rift Valley,Uasin Gishu,Services,Wholesale and retail trade,29101
+2023,Rift Valley,Uasin Gishu,Services,Transport and storage,59655
+2023,Rift Valley,Uasin Gishu,Services,Accommodation and food services,6710
+2023,Rift Valley,Uasin Gishu,Services,Information and communication,3442
+2023,Rift Valley,Uasin Gishu,Services,Financial and insurance activities,21305
+2023,Rift Valley,Uasin Gishu,Services,Real estate activities,26675
+2023,Rift Valley,Uasin Gishu,Services,Professional and technical services,6679
+2023,Rift Valley,Uasin Gishu,Services,Administrative support services,3824
+2023,Rift Valley,Uasin Gishu,Services,Public administration and defence,16292
+2023,Rift Valley,Uasin Gishu,Services,Education,26556
+2023,Rift Valley,Uasin Gishu,Services,Human health and social work,13398
+2023,Rift Valley,Uasin Gishu,Services,Other service activities,8125
+2023,Rift Valley,Elgeyo/Marakwet,Primary,"Agriculture, forestry and fishing",85118
+2023,Rift Valley,Elgeyo/Marakwet,Primary,Mining and quarrying,814
+2023,Rift Valley,Elgeyo/Marakwet,Manufacturing,Manufacturing,2889
+2023,Rift Valley,Elgeyo/Marakwet,Other industry,Electricity supply,146
+2023,Rift Valley,Elgeyo/Marakwet,Other industry,Water supply and waste collection,265
+2023,Rift Valley,Elgeyo/Marakwet,Other industry,Construction,1617
+2023,Rift Valley,Elgeyo/Marakwet,Services,Wholesale and retail trade,2818
+2023,Rift Valley,Elgeyo/Marakwet,Services,Transport and storage,16611
+2023,Rift Valley,Elgeyo/Marakwet,Services,Accommodation and food services,339
+2023,Rift Valley,Elgeyo/Marakwet,Services,Information and communication,1744
+2023,Rift Valley,Elgeyo/Marakwet,Services,Financial and insurance activities,556
+2023,Rift Valley,Elgeyo/Marakwet,Services,Real estate activities,3912
+2023,Rift Valley,Elgeyo/Marakwet,Services,Professional and technical services,879
+2023,Rift Valley,Elgeyo/Marakwet,Services,Administrative support services,752
+2023,Rift Valley,Elgeyo/Marakwet,Services,Public administration and defence,8643
+2023,Rift Valley,Elgeyo/Marakwet,Services,Education,6177
+2023,Rift Valley,Elgeyo/Marakwet,Services,Human health and social work,2992
+2023,Rift Valley,Elgeyo/Marakwet,Services,Other service activities,1012
+2023,Rift Valley,Nandi,Primary,"Agriculture, forestry and fishing",120293
+2023,Rift Valley,Nandi,Primary,Mining and quarrying,995
+2023,Rift Valley,Nandi,Manufacturing,Manufacturing,16749
+2023,Rift Valley,Nandi,Other industry,Electricity supply,1031
+2023,Rift Valley,Nandi,Other industry,Water supply and waste collection,543
+2023,Rift Valley,Nandi,Other industry,Construction,2330
+2023,Rift Valley,Nandi,Services,Wholesale and retail trade,4996
+2023,Rift Valley,Nandi,Services,Transport and storage,18108
+2023,Rift Valley,Nandi,Services,Accommodation and food services,1976
+2023,Rift Valley,Nandi,Services,Information and communication,2569
+2023,Rift Valley,Nandi,Services,Financial and insurance activities,1962
+2023,Rift Valley,Nandi,Services,Real estate activities,8200
+2023,Rift Valley,Nandi,Services,Professional and technical services,2451
+2023,Rift Valley,Nandi,Services,Administrative support services,1451
+2023,Rift Valley,Nandi,Services,Public administration and defence,13665
+2023,Rift Valley,Nandi,Services,Education,10233
+2023,Rift Valley,Nandi,Services,Human health and social work,5074
+2023,Rift Valley,Nandi,Services,Other service activities,3518
+2023,Rift Valley,Baringo,Primary,"Agriculture, forestry and fishing",41857
+2023,Rift Valley,Baringo,Primary,Mining and quarrying,211
+2023,Rift Valley,Baringo,Manufacturing,Manufacturing,5030
+2023,Rift Valley,Baringo,Other industry,Electricity supply,327
+2023,Rift Valley,Baringo,Other industry,Water supply and waste collection,396
+2023,Rift Valley,Baringo,Other industry,Construction,2746
+2023,Rift Valley,Baringo,Services,Wholesale and retail trade,3218
+2023,Rift Valley,Baringo,Services,Transport and storage,17413
+2023,Rift Valley,Baringo,Services,Accommodation and food services,344
+2023,Rift Valley,Baringo,Services,Information and communication,2919
+2023,Rift Valley,Baringo,Services,Financial and insurance activities,2023
+2023,Rift Valley,Baringo,Services,Real estate activities,4027
+2023,Rift Valley,Baringo,Services,Professional and technical services,2005
+2023,Rift Valley,Baringo,Services,Administrative support services,1655
+2023,Rift Valley,Baringo,Services,Public administration and defence,11948
+2023,Rift Valley,Baringo,Services,Education,7589
+2023,Rift Valley,Baringo,Services,Human health and social work,1894
+2023,Rift Valley,Baringo,Services,Other service activities,1898
+2023,Rift Valley,Laikipia,Primary,"Agriculture, forestry and fishing",30495
+2023,Rift Valley,Laikipia,Primary,Mining and quarrying,196
+2023,Rift Valley,Laikipia,Manufacturing,Manufacturing,3327
+2023,Rift Valley,Laikipia,Other industry,Electricity supply,781
+2023,Rift Valley,Laikipia,Other industry,Water supply and waste collection,1418
+2023,Rift Valley,Laikipia,Other industry,Construction,12685
+2023,Rift Valley,Laikipia,Services,Wholesale and retail trade,13152
+2023,Rift Valley,Laikipia,Services,Transport and storage,22130
+2023,Rift Valley,Laikipia,Services,Accommodation and food services,3180
+2023,Rift Valley,Laikipia,Services,Information and communication,2936
+2023,Rift Valley,Laikipia,Services,Financial and insurance activities,4078
+2023,Rift Valley,Laikipia,Services,Real estate activities,7890
+2023,Rift Valley,Laikipia,Services,Professional and technical services,2069
+2023,Rift Valley,Laikipia,Services,Administrative support services,2119
+2023,Rift Valley,Laikipia,Services,Public administration and defence,10966
+2023,Rift Valley,Laikipia,Services,Education,6602
+2023,Rift Valley,Laikipia,Services,Human health and social work,2085
+2023,Rift Valley,Laikipia,Services,Other service activities,2935
+2023,Rift Valley,Nakuru,Primary,"Agriculture, forestry and fishing",242304
+2023,Rift Valley,Nakuru,Primary,Mining and quarrying,998
+2023,Rift Valley,Nakuru,Manufacturing,Manufacturing,44758
+2023,Rift Valley,Nakuru,Other industry,Electricity supply,77797
+2023,Rift Valley,Nakuru,Other industry,Water supply and waste collection,3776
+2023,Rift Valley,Nakuru,Other industry,Construction,37731
+2023,Rift Valley,Nakuru,Services,Wholesale and retail trade,71131
+2023,Rift Valley,Nakuru,Services,Transport and storage,107197
+2023,Rift Valley,Nakuru,Services,Accommodation and food services,14152
+2023,Rift Valley,Nakuru,Services,Information and communication,11179
+2023,Rift Valley,Nakuru,Services,Financial and insurance activities,24204
+2023,Rift Valley,Nakuru,Services,Real estate activities,35424
+2023,Rift Valley,Nakuru,Services,Professional and technical services,10563
+2023,Rift Valley,Nakuru,Services,Administrative support services,8003
+2023,Rift Valley,Nakuru,Services,Public administration and defence,24613
+2023,Rift Valley,Nakuru,Services,Education,24869
+2023,Rift Valley,Nakuru,Services,Human health and social work,10934
+2023,Rift Valley,Nakuru,Services,Other service activities,14267
+2023,Rift Valley,Narok,Primary,"Agriculture, forestry and fishing",115508
+2023,Rift Valley,Narok,Primary,Mining and quarrying,357
+2023,Rift Valley,Narok,Manufacturing,Manufacturing,10058
+2023,Rift Valley,Narok,Other industry,Electricity supply,293
+2023,Rift Valley,Narok,Other industry,Water supply and waste collection,698
+2023,Rift Valley,Narok,Other industry,Construction,2369
+2023,Rift Valley,Narok,Services,Wholesale and retail trade,8199
+2023,Rift Valley,Narok,Services,Transport and storage,26191
+2023,Rift Valley,Narok,Services,Accommodation and food services,1937
+2023,Rift Valley,Narok,Services,Information and communication,6674
+2023,Rift Valley,Narok,Services,Financial and insurance activities,2547
+2023,Rift Valley,Narok,Services,Real estate activities,11528
+2023,Rift Valley,Narok,Services,Professional and technical services,1900
+2023,Rift Valley,Narok,Services,Administrative support services,1596
+2023,Rift Valley,Narok,Services,Public administration and defence,20325
+2023,Rift Valley,Narok,Services,Education,14654
+2023,Rift Valley,Narok,Services,Human health and social work,7511
+2023,Rift Valley,Narok,Services,Other service activities,3960
+2023,Rift Valley,Kajiado,Primary,"Agriculture, forestry and fishing",31890
+2023,Rift Valley,Kajiado,Primary,Mining and quarrying,4698
+2023,Rift Valley,Kajiado,Manufacturing,Manufacturing,12128
+2023,Rift Valley,Kajiado,Other industry,Electricity supply,9614
+2023,Rift Valley,Kajiado,Other industry,Water supply and waste collection,717
+2023,Rift Valley,Kajiado,Other industry,Construction,20143
+2023,Rift Valley,Kajiado,Services,Wholesale and retail trade,11821
+2023,Rift Valley,Kajiado,Services,Transport and storage,26393
+2023,Rift Valley,Kajiado,Services,Accommodation and food services,6479
+2023,Rift Valley,Kajiado,Services,Information and communication,7541
+2023,Rift Valley,Kajiado,Services,Financial and insurance activities,7506
+2023,Rift Valley,Kajiado,Services,Real estate activities,35918
+2023,Rift Valley,Kajiado,Services,Professional and technical services,6260
+2023,Rift Valley,Kajiado,Services,Administrative support services,4643
+2023,Rift Valley,Kajiado,Services,Public administration and defence,15156
+2023,Rift Valley,Kajiado,Services,Education,8645
+2023,Rift Valley,Kajiado,Services,Human health and social work,4325
+2023,Rift Valley,Kajiado,Services,Other service activities,9602
+2023,Rift Valley,Kericho,Primary,"Agriculture, forestry and fishing",103394
+2023,Rift Valley,Kericho,Primary,Mining and quarrying,246
+2023,Rift Valley,Kericho,Manufacturing,Manufacturing,19293
+2023,Rift Valley,Kericho,Other industry,Electricity supply,1774
+2023,Rift Valley,Kericho,Other industry,Water supply and waste collection,769
+2023,Rift Valley,Kericho,Other industry,Construction,7219
+2023,Rift Valley,Kericho,Services,Wholesale and retail trade,15290
+2023,Rift Valley,Kericho,Services,Transport and storage,22775
+2023,Rift Valley,Kericho,Services,Accommodation and food services,3141
+2023,Rift Valley,Kericho,Services,Information and communication,3418
+2023,Rift Valley,Kericho,Services,Financial and insurance activities,5809
+2023,Rift Valley,Kericho,Services,Real estate activities,9717
+2023,Rift Valley,Kericho,Services,Professional and technical services,3008
+2023,Rift Valley,Kericho,Services,Administrative support services,2025
+2023,Rift Valley,Kericho,Services,Public administration and defence,11707
+2023,Rift Valley,Kericho,Services,Education,12303
+2023,Rift Valley,Kericho,Services,Human health and social work,4746
+2023,Rift Valley,Kericho,Services,Other service activities,3769
+2023,Rift Valley,Bomet,Primary,"Agriculture, forestry and fishing",106589
+2023,Rift Valley,Bomet,Primary,Mining and quarrying,1041
+2023,Rift Valley,Bomet,Manufacturing,Manufacturing,19036
+2023,Rift Valley,Bomet,Other industry,Electricity supply,1013
+2023,Rift Valley,Bomet,Other industry,Water supply and waste collection,536
+2023,Rift Valley,Bomet,Other industry,Construction,16398
+2023,Rift Valley,Bomet,Services,Wholesale and retail trade,1768
+2023,Rift Valley,Bomet,Services,Transport and storage,19727
+2023,Rift Valley,Bomet,Services,Accommodation and food services,1548
+2023,Rift Valley,Bomet,Services,Information and communication,1353
+2023,Rift Valley,Bomet,Services,Financial and insurance activities,1505
+2023,Rift Valley,Bomet,Services,Real estate activities,4676
+2023,Rift Valley,Bomet,Services,Professional and technical services,2403
+2023,Rift Valley,Bomet,Services,Administrative support services,1518
+2023,Rift Valley,Bomet,Services,Public administration and defence,12207
+2023,Rift Valley,Bomet,Services,Education,11773
+2023,Rift Valley,Bomet,Services,Human health and social work,3538
+2023,Rift Valley,Bomet,Services,Other service activities,2999
+2023,Western,Kakamega,Primary,"Agriculture, forestry and fishing",102262
+2023,Western,Kakamega,Primary,Mining and quarrying,2421
+2023,Western,Kakamega,Manufacturing,Manufacturing,22992
+2023,Western,Kakamega,Other industry,Electricity supply,808
+2023,Western,Kakamega,Other industry,Water supply and waste collection,1667
+2023,Western,Kakamega,Other industry,Construction,5260
+2023,Western,Kakamega,Services,Wholesale and retail trade,19252
+2023,Western,Kakamega,Services,Transport and storage,32004
+2023,Western,Kakamega,Services,Accommodation and food services,3593
+2023,Western,Kakamega,Services,Information and communication,7772
+2023,Western,Kakamega,Services,Financial and insurance activities,5014
+2023,Western,Kakamega,Services,Real estate activities,18771
+2023,Western,Kakamega,Services,Professional and technical services,4989
+2023,Western,Kakamega,Services,Administrative support services,3520
+2023,Western,Kakamega,Services,Public administration and defence,23553
+2023,Western,Kakamega,Services,Education,24422
+2023,Western,Kakamega,Services,Human health and social work,3824
+2023,Western,Kakamega,Services,Other service activities,6835
+2023,Western,Vihiga,Primary,"Agriculture, forestry and fishing",42010
+2023,Western,Vihiga,Primary,Mining and quarrying,2798
+2023,Western,Vihiga,Manufacturing,Manufacturing,1682
+2023,Western,Vihiga,Other industry,Electricity supply,393
+2023,Western,Vihiga,Other industry,Water supply and waste collection,471
+2023,Western,Vihiga,Other industry,Construction,8885
+2023,Western,Vihiga,Services,Wholesale and retail trade,4365
+2023,Western,Vihiga,Services,Transport and storage,11018
+2023,Western,Vihiga,Services,Accommodation and food services,64
+2023,Western,Vihiga,Services,Information and communication,1097
+2023,Western,Vihiga,Services,Financial and insurance activities,1151
+2023,Western,Vihiga,Services,Real estate activities,8182
+2023,Western,Vihiga,Services,Professional and technical services,1718
+2023,Western,Vihiga,Services,Administrative support services,1340
+2023,Western,Vihiga,Services,Public administration and defence,9448
+2023,Western,Vihiga,Services,Education,10220
+2023,Western,Vihiga,Services,Human health and social work,3655
+2023,Western,Vihiga,Services,Other service activities,2490
+2023,Western,Bungoma,Primary,"Agriculture, forestry and fishing",106213
+2023,Western,Bungoma,Primary,Mining and quarrying,509
+2023,Western,Bungoma,Manufacturing,Manufacturing,9168
+2023,Western,Bungoma,Other industry,Electricity supply,1280
+2023,Western,Bungoma,Other industry,Water supply and waste collection,1292
+2023,Western,Bungoma,Other industry,Construction,8465
+2023,Western,Bungoma,Services,Wholesale and retail trade,14085
+2023,Western,Bungoma,Services,Transport and storage,42688
+2023,Western,Bungoma,Services,Accommodation and food services,3338
+2023,Western,Bungoma,Services,Information and communication,5043
+2023,Western,Bungoma,Services,Financial and insurance activities,4276
+2023,Western,Bungoma,Services,Real estate activities,12522
+2023,Western,Bungoma,Services,Professional and technical services,4189
+2023,Western,Bungoma,Services,Administrative support services,2728
+2023,Western,Bungoma,Services,Public administration and defence,18834
+2023,Western,Bungoma,Services,Education,21157
+2023,Western,Bungoma,Services,Human health and social work,4701
+2023,Western,Bungoma,Services,Other service activities,5753
+2023,Western,Busia,Primary,"Agriculture, forestry and fishing",40029
+2023,Western,Busia,Primary,Mining and quarrying,495
+2023,Western,Busia,Manufacturing,Manufacturing,6274
+2023,Western,Busia,Other industry,Electricity supply,393
+2023,Western,Busia,Other industry,Water supply and waste collection,577
+2023,Western,Busia,Other industry,Construction,11984
+2023,Western,Busia,Services,Wholesale and retail trade,3643
+2023,Western,Busia,Services,Transport and storage,16879
+2023,Western,Busia,Services,Accommodation and food services,265
+2023,Western,Busia,Services,Information and communication,1385
+2023,Western,Busia,Services,Financial and insurance activities,2060
+2023,Western,Busia,Services,Real estate activities,5419
+2023,Western,Busia,Services,Professional and technical services,2017
+2023,Western,Busia,Services,Administrative support services,1273
+2023,Western,Busia,Services,Public administration and defence,12772
+2023,Western,Busia,Services,Education,11410
+2023,Western,Busia,Services,Human health and social work,3344
+2023,Western,Busia,Services,Other service activities,3785
+2023,Nyanza,Siaya,Primary,"Agriculture, forestry and fishing",53429
+2023,Nyanza,Siaya,Primary,Mining and quarrying,1907
+2023,Nyanza,Siaya,Manufacturing,Manufacturing,3935
+2023,Nyanza,Siaya,Other industry,Electricity supply,444
+2023,Nyanza,Siaya,Other industry,Water supply and waste collection,743
+2023,Nyanza,Siaya,Other industry,Construction,9659
+2023,Nyanza,Siaya,Services,Wholesale and retail trade,1671
+2023,Nyanza,Siaya,Services,Transport and storage,18791
+2023,Nyanza,Siaya,Services,Accommodation and food services,747
+2023,Nyanza,Siaya,Services,Information and communication,3178
+2023,Nyanza,Siaya,Services,Financial and insurance activities,1212
+2023,Nyanza,Siaya,Services,Real estate activities,7984
+2023,Nyanza,Siaya,Services,Professional and technical services,3298
+2023,Nyanza,Siaya,Services,Administrative support services,1488
+2023,Nyanza,Siaya,Services,Public administration and defence,11394
+2023,Nyanza,Siaya,Services,Education,14253
+2023,Nyanza,Siaya,Services,Human health and social work,3220
+2023,Nyanza,Siaya,Services,Other service activities,5266
+2023,Nyanza,Kisumu,Primary,"Agriculture, forestry and fishing",53623
+2023,Nyanza,Kisumu,Primary,Mining and quarrying,2746
+2023,Nyanza,Kisumu,Manufacturing,Manufacturing,38864
+2023,Nyanza,Kisumu,Other industry,Electricity supply,8611
+2023,Nyanza,Kisumu,Other industry,Water supply and waste collection,2368
+2023,Nyanza,Kisumu,Other industry,Construction,25427
+2023,Nyanza,Kisumu,Services,Wholesale and retail trade,25338
+2023,Nyanza,Kisumu,Services,Transport and storage,61919
+2023,Nyanza,Kisumu,Services,Accommodation and food services,7123
+2023,Nyanza,Kisumu,Services,Information and communication,5747
+2023,Nyanza,Kisumu,Services,Financial and insurance activities,17916
+2023,Nyanza,Kisumu,Services,Real estate activities,39920
+2023,Nyanza,Kisumu,Services,Professional and technical services,6341
+2023,Nyanza,Kisumu,Services,Administrative support services,4461
+2023,Nyanza,Kisumu,Services,Public administration and defence,15954
+2023,Nyanza,Kisumu,Services,Education,17793
+2023,Nyanza,Kisumu,Services,Human health and social work,5863
+2023,Nyanza,Kisumu,Services,Other service activities,7943
+2023,Nyanza,Homa Bay,Primary,"Agriculture, forestry and fishing",79853
+2023,Nyanza,Homa Bay,Primary,Mining and quarrying,716
+2023,Nyanza,Homa Bay,Manufacturing,Manufacturing,10079
+2023,Nyanza,Homa Bay,Other industry,Electricity supply,375
+2023,Nyanza,Homa Bay,Other industry,Water supply and waste collection,608
+2023,Nyanza,Homa Bay,Other industry,Construction,3721
+2023,Nyanza,Homa Bay,Services,Wholesale and retail trade,6789
+2023,Nyanza,Homa Bay,Services,Transport and storage,23885
+2023,Nyanza,Homa Bay,Services,Accommodation and food services,1956
+2023,Nyanza,Homa Bay,Services,Information and communication,2298
+2023,Nyanza,Homa Bay,Services,Financial and insurance activities,1722
+2023,Nyanza,Homa Bay,Services,Real estate activities,6739
+2023,Nyanza,Homa Bay,Services,Professional and technical services,3257
+2023,Nyanza,Homa Bay,Services,Administrative support services,1845
+2023,Nyanza,Homa Bay,Services,Public administration and defence,14214
+2023,Nyanza,Homa Bay,Services,Education,15106
+2023,Nyanza,Homa Bay,Services,Human health and social work,5514
+2023,Nyanza,Homa Bay,Services,Other service activities,4969
+2023,Nyanza,Migori,Primary,"Agriculture, forestry and fishing",59087
+2023,Nyanza,Migori,Primary,Mining and quarrying,10110
+2023,Nyanza,Migori,Manufacturing,Manufacturing,5219
+2023,Nyanza,Migori,Other industry,Electricity supply,505
+2023,Nyanza,Migori,Other industry,Water supply and waste collection,553
+2023,Nyanza,Migori,Other industry,Construction,1866
+2023,Nyanza,Migori,Services,Wholesale and retail trade,5983
+2023,Nyanza,Migori,Services,Transport and storage,22702
+2023,Nyanza,Migori,Services,Accommodation and food services,2246
+2023,Nyanza,Migori,Services,Information and communication,2634
+2023,Nyanza,Migori,Services,Financial and insurance activities,1771
+2023,Nyanza,Migori,Services,Real estate activities,6255
+2023,Nyanza,Migori,Services,Professional and technical services,2791
+2023,Nyanza,Migori,Services,Administrative support services,1540
+2023,Nyanza,Migori,Services,Public administration and defence,15026
+2023,Nyanza,Migori,Services,Education,16412
+2023,Nyanza,Migori,Services,Human health and social work,3943
+2023,Nyanza,Migori,Services,Other service activities,4502
+2023,Nyanza,Kisii,Primary,"Agriculture, forestry and fishing",104980
+2023,Nyanza,Kisii,Primary,Mining and quarrying,689
+2023,Nyanza,Kisii,Manufacturing,Manufacturing,6746
+2023,Nyanza,Kisii,Other industry,Electricity supply,934
+2023,Nyanza,Kisii,Other industry,Water supply and waste collection,1096
+2023,Nyanza,Kisii,Other industry,Construction,10037
+2023,Nyanza,Kisii,Services,Wholesale and retail trade,14369
+2023,Nyanza,Kisii,Services,Transport and storage,51019
+2023,Nyanza,Kisii,Services,Accommodation and food services,3515
+2023,Nyanza,Kisii,Services,Information and communication,1815
+2023,Nyanza,Kisii,Services,Financial and insurance activities,7228
+2023,Nyanza,Kisii,Services,Real estate activities,11992
+2023,Nyanza,Kisii,Services,Professional and technical services,4052
+2023,Nyanza,Kisii,Services,Administrative support services,2947
+2023,Nyanza,Kisii,Services,Public administration and defence,16936
+2023,Nyanza,Kisii,Services,Education,19167
+2023,Nyanza,Kisii,Services,Human health and social work,5978
+2023,Nyanza,Kisii,Services,Other service activities,4373
+2023,Nyanza,Nyamira,Primary,"Agriculture, forestry and fishing",70077
+2023,Nyanza,Nyamira,Primary,Mining and quarrying,2311
+2023,Nyanza,Nyamira,Manufacturing,Manufacturing,8048
+2023,Nyanza,Nyamira,Other industry,Electricity supply,621
+2023,Nyanza,Nyamira,Other industry,Water supply and waste collection,474
+2023,Nyanza,Nyamira,Other industry,Construction,5867
+2023,Nyanza,Nyamira,Services,Wholesale and retail trade,6230
+2023,Nyanza,Nyamira,Services,Transport and storage,20516
+2023,Nyanza,Nyamira,Services,Accommodation and food services,2060
+2023,Nyanza,Nyamira,Services,Information and communication,1589
+2023,Nyanza,Nyamira,Services,Financial and insurance activities,1089
+2023,Nyanza,Nyamira,Services,Real estate activities,5828
+2023,Nyanza,Nyamira,Services,Professional and technical services,1397
+2023,Nyanza,Nyamira,Services,Administrative support services,1234
+2023,Nyanza,Nyamira,Services,Public administration and defence,10051
+2023,Nyanza,Nyamira,Services,Education,7942
+2023,Nyanza,Nyamira,Services,Human health and social work,4718
+2023,Nyanza,Nyamira,Services,Other service activities,1644
+2023,Nairobi,Nairobi City,Primary,"Agriculture, forestry and fishing",7122
+2023,Nairobi,Nairobi City,Primary,Mining and quarrying,1267
+2023,Nairobi,Nairobi City,Manufacturing,Manufacturing,407957
+2023,Nairobi,Nairobi City,Other industry,Electricity supply,41122
+2023,Nairobi,Nairobi City,Other industry,Water supply and waste collection,21152
+2023,Nairobi,Nairobi City,Other industry,Construction,409871
+2023,Nairobi,Nairobi City,Services,Wholesale and retail trade,553087
+2023,Nairobi,Nairobi City,Services,Transport and storage,575410
+2023,Nairobi,Nairobi City,Services,Accommodation and food services,41979
+2023,Nairobi,Nairobi City,Services,Information and communication,158914
+2023,Nairobi,Nairobi City,Services,Financial and insurance activities,894541
+2023,Nairobi,Nairobi City,Services,Real estate activities,628260
+2023,Nairobi,Nairobi City,Services,Professional and technical services,48200
+2023,Nairobi,Nairobi City,Services,Administrative support services,40732
+2023,Nairobi,Nairobi City,Services,Public administration and defence,62507
+2023,Nairobi,Nairobi City,Services,Education,55023
+2023,Nairobi,Nairobi City,Services,Human health and social work,43925
+2023,Nairobi,Nairobi City,Services,Other service activities,66410
+2024,Coast,Mombasa,Primary,"Agriculture, forestry and fishing",5910
+2024,Coast,Mombasa,Primary,Mining and quarrying,2072
+2024,Coast,Mombasa,Manufacturing,Manufacturing,119021
+2024,Coast,Mombasa,Other industry,Electricity supply,21633
+2024,Coast,Mombasa,Other industry,Water supply and waste collection,2079
+2024,Coast,Mombasa,Other industry,Construction,87676
+2024,Coast,Mombasa,Services,Wholesale and retail trade,78759
+2024,Coast,Mombasa,Services,Transport and storage,148748
+2024,Coast,Mombasa,Services,Accommodation and food services,24168
+2024,Coast,Mombasa,Services,Information and communication,18865
+2024,Coast,Mombasa,Services,Financial and insurance activities,72991
+2024,Coast,Mombasa,Services,Real estate activities,73900
+2024,Coast,Mombasa,Services,Professional and technical services,10170
+2024,Coast,Mombasa,Services,Administrative support services,8678
+2024,Coast,Mombasa,Services,Public administration and defence,23952
+2024,Coast,Mombasa,Services,Education,10238
+2024,Coast,Mombasa,Services,Human health and social work,9642
+2024,Coast,Mombasa,Services,Other service activities,15296
+2024,Coast,Kwale,Primary,"Agriculture, forestry and fishing",55143
+2024,Coast,Kwale,Primary,Mining and quarrying,6901
+2024,Coast,Kwale,Manufacturing,Manufacturing,8744
+2024,Coast,Kwale,Other industry,Electricity supply,3931
+2024,Coast,Kwale,Other industry,Water supply and waste collection,667
+2024,Coast,Kwale,Other industry,Construction,6986
+2024,Coast,Kwale,Services,Wholesale and retail trade,2607
+2024,Coast,Kwale,Services,Transport and storage,19512
+2024,Coast,Kwale,Services,Accommodation and food services,8939
+2024,Coast,Kwale,Services,Information and communication,3081
+2024,Coast,Kwale,Services,Financial and insurance activities,2322
+2024,Coast,Kwale,Services,Real estate activities,13290
+2024,Coast,Kwale,Services,Professional and technical services,2356
+2024,Coast,Kwale,Services,Administrative support services,1550
+2024,Coast,Kwale,Services,Public administration and defence,16915
+2024,Coast,Kwale,Services,Education,8495
+2024,Coast,Kwale,Services,Human health and social work,4430
+2024,Coast,Kwale,Services,Other service activities,4196
+2024,Coast,Kilifi,Primary,"Agriculture, forestry and fishing",69330
+2024,Coast,Kilifi,Primary,Mining and quarrying,5967
+2024,Coast,Kilifi,Manufacturing,Manufacturing,56123
+2024,Coast,Kilifi,Other industry,Electricity supply,10339
+2024,Coast,Kilifi,Other industry,Water supply and waste collection,2626
+2024,Coast,Kilifi,Other industry,Construction,3438
+2024,Coast,Kilifi,Services,Wholesale and retail trade,15456
+2024,Coast,Kilifi,Services,Transport and storage,50466
+2024,Coast,Kilifi,Services,Accommodation and food services,8246
+2024,Coast,Kilifi,Services,Information and communication,8493
+2024,Coast,Kilifi,Services,Financial and insurance activities,5834
+2024,Coast,Kilifi,Services,Real estate activities,26297
+2024,Coast,Kilifi,Services,Professional and technical services,5353
+2024,Coast,Kilifi,Services,Administrative support services,3516
+2024,Coast,Kilifi,Services,Public administration and defence,21578
+2024,Coast,Kilifi,Services,Education,14975
+2024,Coast,Kilifi,Services,Human health and social work,6469
+2024,Coast,Kilifi,Services,Other service activities,8688
+2024,Coast,Tana River,Primary,"Agriculture, forestry and fishing",18160
+2024,Coast,Tana River,Primary,Mining and quarrying,102
+2024,Coast,Tana River,Manufacturing,Manufacturing,1119
+2024,Coast,Tana River,Other industry,Electricity supply,111
+2024,Coast,Tana River,Other industry,Water supply and waste collection,193
+2024,Coast,Tana River,Other industry,Construction,272
+2024,Coast,Tana River,Services,Wholesale and retail trade,1910
+2024,Coast,Tana River,Services,Transport and storage,4931
+2024,Coast,Tana River,Services,Accommodation and food services,84
+2024,Coast,Tana River,Services,Information and communication,1148
+2024,Coast,Tana River,Services,Financial and insurance activities,460
+2024,Coast,Tana River,Services,Real estate activities,2639
+2024,Coast,Tana River,Services,Professional and technical services,468
+2024,Coast,Tana River,Services,Administrative support services,544
+2024,Coast,Tana River,Services,Public administration and defence,12270
+2024,Coast,Tana River,Services,Education,3990
+2024,Coast,Tana River,Services,Human health and social work,1996
+2024,Coast,Tana River,Services,Other service activities,946
+2024,Coast,Lamu,Primary,"Agriculture, forestry and fishing",16680
+2024,Coast,Lamu,Primary,Mining and quarrying,225
+2024,Coast,Lamu,Manufacturing,Manufacturing,1685
+2024,Coast,Lamu,Other industry,Electricity supply,305
+2024,Coast,Lamu,Other industry,Water supply and waste collection,86
+2024,Coast,Lamu,Other industry,Construction,240
+2024,Coast,Lamu,Services,Wholesale and retail trade,3560
+2024,Coast,Lamu,Services,Transport and storage,10938
+2024,Coast,Lamu,Services,Accommodation and food services,583
+2024,Coast,Lamu,Services,Information and communication,1005
+2024,Coast,Lamu,Services,Financial and insurance activities,644
+2024,Coast,Lamu,Services,Real estate activities,2776
+2024,Coast,Lamu,Services,Professional and technical services,532
+2024,Coast,Lamu,Services,Administrative support services,456
+2024,Coast,Lamu,Services,Public administration and defence,6391
+2024,Coast,Lamu,Services,Education,1706
+2024,Coast,Lamu,Services,Human health and social work,1631
+2024,Coast,Lamu,Services,Other service activities,985
+2024,Coast,Taita/Taveta,Primary,"Agriculture, forestry and fishing",23781
+2024,Coast,Taita/Taveta,Primary,Mining and quarrying,1302
+2024,Coast,Taita/Taveta,Manufacturing,Manufacturing,3514
+2024,Coast,Taita/Taveta,Other industry,Electricity supply,962
+2024,Coast,Taita/Taveta,Other industry,Water supply and waste collection,813
+2024,Coast,Taita/Taveta,Other industry,Construction,4659
+2024,Coast,Taita/Taveta,Services,Wholesale and retail trade,17001
+2024,Coast,Taita/Taveta,Services,Transport and storage,10661
+2024,Coast,Taita/Taveta,Services,Accommodation and food services,2500
+2024,Coast,Taita/Taveta,Services,Information and communication,1954
+2024,Coast,Taita/Taveta,Services,Financial and insurance activities,1663
+2024,Coast,Taita/Taveta,Services,Real estate activities,6418
+2024,Coast,Taita/Taveta,Services,Professional and technical services,1590
+2024,Coast,Taita/Taveta,Services,Administrative support services,1440
+2024,Coast,Taita/Taveta,Services,Public administration and defence,12496
+2024,Coast,Taita/Taveta,Services,Education,4171
+2024,Coast,Taita/Taveta,Services,Human health and social work,1200
+2024,Coast,Taita/Taveta,Services,Other service activities,2323
+2024,North Eastern,Garissa,Primary,"Agriculture, forestry and fishing",34162
+2024,North Eastern,Garissa,Primary,Mining and quarrying,1001
+2024,North Eastern,Garissa,Manufacturing,Manufacturing,1699
+2024,North Eastern,Garissa,Other industry,Electricity supply,1423
+2024,North Eastern,Garissa,Other industry,Water supply and waste collection,833
+2024,North Eastern,Garissa,Other industry,Construction,3286
+2024,North Eastern,Garissa,Services,Wholesale and retail trade,7636
+2024,North Eastern,Garissa,Services,Transport and storage,3895
+2024,North Eastern,Garissa,Services,Accommodation and food services,1147
+2024,North Eastern,Garissa,Services,Information and communication,1136
+2024,North Eastern,Garissa,Services,Financial and insurance activities,1599
+2024,North Eastern,Garissa,Services,Real estate activities,5309
+2024,North Eastern,Garissa,Services,Professional and technical services,351
+2024,North Eastern,Garissa,Services,Administrative support services,708
+2024,North Eastern,Garissa,Services,Public administration and defence,15712
+2024,North Eastern,Garissa,Services,Education,4633
+2024,North Eastern,Garissa,Services,Human health and social work,3497
+2024,North Eastern,Garissa,Services,Other service activities,1595
+2024,North Eastern,Wajir,Primary,"Agriculture, forestry and fishing",26566
+2024,North Eastern,Wajir,Primary,Mining and quarrying,805
+2024,North Eastern,Wajir,Manufacturing,Manufacturing,1686
+2024,North Eastern,Wajir,Other industry,Electricity supply,193
+2024,North Eastern,Wajir,Other industry,Water supply and waste collection,316
+2024,North Eastern,Wajir,Other industry,Construction,6918
+2024,North Eastern,Wajir,Services,Wholesale and retail trade,1417
+2024,North Eastern,Wajir,Services,Transport and storage,5448
+2024,North Eastern,Wajir,Services,Accommodation and food services,97
+2024,North Eastern,Wajir,Services,Information and communication,504
+2024,North Eastern,Wajir,Services,Financial and insurance activities,630
+2024,North Eastern,Wajir,Services,Real estate activities,2229
+2024,North Eastern,Wajir,Services,Professional and technical services,304
+2024,North Eastern,Wajir,Services,Administrative support services,388
+2024,North Eastern,Wajir,Services,Public administration and defence,18340
+2024,North Eastern,Wajir,Services,Education,5542
+2024,North Eastern,Wajir,Services,Human health and social work,3992
+2024,North Eastern,Wajir,Services,Other service activities,1196
+2024,North Eastern,Mandera,Primary,"Agriculture, forestry and fishing",34682
+2024,North Eastern,Mandera,Primary,Mining and quarrying,318
+2024,North Eastern,Mandera,Manufacturing,Manufacturing,1844
+2024,North Eastern,Mandera,Other industry,Electricity supply,242
+2024,North Eastern,Mandera,Other industry,Water supply and waste collection,294
+2024,North Eastern,Mandera,Other industry,Construction,5635
+2024,North Eastern,Mandera,Services,Wholesale and retail trade,1966
+2024,North Eastern,Mandera,Services,Transport and storage,3168
+2024,North Eastern,Mandera,Services,Accommodation and food services,259
+2024,North Eastern,Mandera,Services,Information and communication,1021
+2024,North Eastern,Mandera,Services,Financial and insurance activities,1309
+2024,North Eastern,Mandera,Services,Real estate activities,4523
+2024,North Eastern,Mandera,Services,Professional and technical services,285
+2024,North Eastern,Mandera,Services,Administrative support services,508
+2024,North Eastern,Mandera,Services,Public administration and defence,19369
+2024,North Eastern,Mandera,Services,Education,7348
+2024,North Eastern,Mandera,Services,Human health and social work,4349
+2024,North Eastern,Mandera,Services,Other service activities,1377
+2024,Eastern,Marsabit,Primary,"Agriculture, forestry and fishing",23375
+2024,Eastern,Marsabit,Primary,Mining and quarrying,129
+2024,Eastern,Marsabit,Manufacturing,Manufacturing,981
+2024,Eastern,Marsabit,Other industry,Electricity supply,14042
+2024,Eastern,Marsabit,Other industry,Water supply and waste collection,171
+2024,Eastern,Marsabit,Other industry,Construction,17375
+2024,Eastern,Marsabit,Services,Wholesale and retail trade,2264
+2024,Eastern,Marsabit,Services,Transport and storage,3919
+2024,Eastern,Marsabit,Services,Accommodation and food services,356
+2024,Eastern,Marsabit,Services,Information and communication,1053
+2024,Eastern,Marsabit,Services,Financial and insurance activities,1186
+2024,Eastern,Marsabit,Services,Real estate activities,2837
+2024,Eastern,Marsabit,Services,Professional and technical services,442
+2024,Eastern,Marsabit,Services,Administrative support services,625
+2024,Eastern,Marsabit,Services,Public administration and defence,12906
+2024,Eastern,Marsabit,Services,Education,3189
+2024,Eastern,Marsabit,Services,Human health and social work,2916
+2024,Eastern,Marsabit,Services,Other service activities,1312
+2024,Eastern,Isiolo,Primary,"Agriculture, forestry and fishing",14008
+2024,Eastern,Isiolo,Primary,Mining and quarrying,72
+2024,Eastern,Isiolo,Manufacturing,Manufacturing,784
+2024,Eastern,Isiolo,Other industry,Electricity supply,246
+2024,Eastern,Isiolo,Other industry,Water supply and waste collection,273
+2024,Eastern,Isiolo,Other industry,Construction,4156
+2024,Eastern,Isiolo,Services,Wholesale and retail trade,3920
+2024,Eastern,Isiolo,Services,Transport and storage,2654
+2024,Eastern,Isiolo,Services,Accommodation and food services,1036
+2024,Eastern,Isiolo,Services,Information and communication,876
+2024,Eastern,Isiolo,Services,Financial and insurance activities,784
+2024,Eastern,Isiolo,Services,Real estate activities,2263
+2024,Eastern,Isiolo,Services,Professional and technical services,595
+2024,Eastern,Isiolo,Services,Administrative support services,889
+2024,Eastern,Isiolo,Services,Public administration and defence,9353
+2024,Eastern,Isiolo,Services,Education,1873
+2024,Eastern,Isiolo,Services,Human health and social work,1611
+2024,Eastern,Isiolo,Services,Other service activities,1151
+2024,Eastern,Meru,Primary,"Agriculture, forestry and fishing",306838
+2024,Eastern,Meru,Primary,Mining and quarrying,5630
+2024,Eastern,Meru,Manufacturing,Manufacturing,23908
+2024,Eastern,Meru,Other industry,Electricity supply,1865
+2024,Eastern,Meru,Other industry,Water supply and waste collection,1029
+2024,Eastern,Meru,Other industry,Construction,10490
+2024,Eastern,Meru,Services,Wholesale and retail trade,13976
+2024,Eastern,Meru,Services,Transport and storage,57651
+2024,Eastern,Meru,Services,Accommodation and food services,1781
+2024,Eastern,Meru,Services,Information and communication,5456
+2024,Eastern,Meru,Services,Financial and insurance activities,13201
+2024,Eastern,Meru,Services,Real estate activities,26431
+2024,Eastern,Meru,Services,Professional and technical services,6512
+2024,Eastern,Meru,Services,Administrative support services,3880
+2024,Eastern,Meru,Services,Public administration and defence,19371
+2024,Eastern,Meru,Services,Education,15809
+2024,Eastern,Meru,Services,Human health and social work,6261
+2024,Eastern,Meru,Services,Other service activities,8756
+2024,Eastern,Tharaka-Nithi,Primary,"Agriculture, forestry and fishing",36330
+2024,Eastern,Tharaka-Nithi,Primary,Mining and quarrying,329
+2024,Eastern,Tharaka-Nithi,Manufacturing,Manufacturing,4072
+2024,Eastern,Tharaka-Nithi,Other industry,Electricity supply,415
+2024,Eastern,Tharaka-Nithi,Other industry,Water supply and waste collection,338
+2024,Eastern,Tharaka-Nithi,Other industry,Construction,7486
+2024,Eastern,Tharaka-Nithi,Services,Wholesale and retail trade,2138
+2024,Eastern,Tharaka-Nithi,Services,Transport and storage,11110
+2024,Eastern,Tharaka-Nithi,Services,Accommodation and food services,2721
+2024,Eastern,Tharaka-Nithi,Services,Information and communication,2143
+2024,Eastern,Tharaka-Nithi,Services,Financial and insurance activities,1223
+2024,Eastern,Tharaka-Nithi,Services,Real estate activities,3392
+2024,Eastern,Tharaka-Nithi,Services,Professional and technical services,1761
+2024,Eastern,Tharaka-Nithi,Services,Administrative support services,1195
+2024,Eastern,Tharaka-Nithi,Services,Public administration and defence,8895
+2024,Eastern,Tharaka-Nithi,Services,Education,9170
+2024,Eastern,Tharaka-Nithi,Services,Human health and social work,880
+2024,Eastern,Tharaka-Nithi,Services,Other service activities,1814
+2024,Eastern,Embu,Primary,"Agriculture, forestry and fishing",60739
+2024,Eastern,Embu,Primary,Mining and quarrying,406
+2024,Eastern,Embu,Manufacturing,Manufacturing,5291
+2024,Eastern,Embu,Other industry,Electricity supply,24331
+2024,Eastern,Embu,Other industry,Water supply and waste collection,1291
+2024,Eastern,Embu,Other industry,Construction,18509
+2024,Eastern,Embu,Services,Wholesale and retail trade,13702
+2024,Eastern,Embu,Services,Transport and storage,45160
+2024,Eastern,Embu,Services,Accommodation and food services,3265
+2024,Eastern,Embu,Services,Information and communication,3146
+2024,Eastern,Embu,Services,Financial and insurance activities,5076
+2024,Eastern,Embu,Services,Real estate activities,9732
+2024,Eastern,Embu,Services,Professional and technical services,2853
+2024,Eastern,Embu,Services,Administrative support services,1991
+2024,Eastern,Embu,Services,Public administration and defence,9997
+2024,Eastern,Embu,Services,Education,7125
+2024,Eastern,Embu,Services,Human health and social work,3754
+2024,Eastern,Embu,Services,Other service activities,3507
+2024,Eastern,Kitui,Primary,"Agriculture, forestry and fishing",68893
+2024,Eastern,Kitui,Primary,Mining and quarrying,1164
+2024,Eastern,Kitui,Manufacturing,Manufacturing,4996
+2024,Eastern,Kitui,Other industry,Electricity supply,607
+2024,Eastern,Kitui,Other industry,Water supply and waste collection,910
+2024,Eastern,Kitui,Other industry,Construction,4984
+2024,Eastern,Kitui,Services,Wholesale and retail trade,8883
+2024,Eastern,Kitui,Services,Transport and storage,34196
+2024,Eastern,Kitui,Services,Accommodation and food services,3556
+2024,Eastern,Kitui,Services,Information and communication,4129
+2024,Eastern,Kitui,Services,Financial and insurance activities,2868
+2024,Eastern,Kitui,Services,Real estate activities,9915
+2024,Eastern,Kitui,Services,Professional and technical services,3320
+2024,Eastern,Kitui,Services,Administrative support services,2412
+2024,Eastern,Kitui,Services,Public administration and defence,20614
+2024,Eastern,Kitui,Services,Education,14218
+2024,Eastern,Kitui,Services,Human health and social work,6209
+2024,Eastern,Kitui,Services,Other service activities,5547
+2024,Eastern,Machakos,Primary,"Agriculture, forestry and fishing",72600
+2024,Eastern,Machakos,Primary,Mining and quarrying,17257
+2024,Eastern,Machakos,Manufacturing,Manufacturing,100203
+2024,Eastern,Machakos,Other industry,Electricity supply,13590
+2024,Eastern,Machakos,Other industry,Water supply and waste collection,1315
+2024,Eastern,Machakos,Other industry,Construction,37946
+2024,Eastern,Machakos,Services,Wholesale and retail trade,42808
+2024,Eastern,Machakos,Services,Transport and storage,48090
+2024,Eastern,Machakos,Services,Accommodation and food services,7968
+2024,Eastern,Machakos,Services,Information and communication,10867
+2024,Eastern,Machakos,Services,Financial and insurance activities,9821
+2024,Eastern,Machakos,Services,Real estate activities,40930
+2024,Eastern,Machakos,Services,Professional and technical services,9374
+2024,Eastern,Machakos,Services,Administrative support services,6085
+2024,Eastern,Machakos,Services,Public administration and defence,23432
+2024,Eastern,Machakos,Services,Education,18018
+2024,Eastern,Machakos,Services,Human health and social work,7700
+2024,Eastern,Machakos,Services,Other service activities,11087
+2024,Eastern,Makueni,Primary,"Agriculture, forestry and fishing",42076
+2024,Eastern,Makueni,Primary,Mining and quarrying,1141
+2024,Eastern,Makueni,Manufacturing,Manufacturing,6136
+2024,Eastern,Makueni,Other industry,Electricity supply,995
+2024,Eastern,Makueni,Other industry,Water supply and waste collection,639
+2024,Eastern,Makueni,Other industry,Construction,7142
+2024,Eastern,Makueni,Services,Wholesale and retail trade,14267
+2024,Eastern,Makueni,Services,Transport and storage,24973
+2024,Eastern,Makueni,Services,Accommodation and food services,3673
+2024,Eastern,Makueni,Services,Information and communication,3087
+2024,Eastern,Makueni,Services,Financial and insurance activities,2165
+2024,Eastern,Makueni,Services,Real estate activities,7630
+2024,Eastern,Makueni,Services,Professional and technical services,3851
+2024,Eastern,Makueni,Services,Administrative support services,2442
+2024,Eastern,Makueni,Services,Public administration and defence,17161
+2024,Eastern,Makueni,Services,Education,11706
+2024,Eastern,Makueni,Services,Human health and social work,5055
+2024,Eastern,Makueni,Services,Other service activities,5957
+2024,Central,Nyandarua,Primary,"Agriculture, forestry and fishing",152245
+2024,Central,Nyandarua,Primary,Mining and quarrying,1269
+2024,Central,Nyandarua,Manufacturing,Manufacturing,3483
+2024,Central,Nyandarua,Other industry,Electricity supply,1190
+2024,Central,Nyandarua,Other industry,Water supply and waste collection,405
+2024,Central,Nyandarua,Other industry,Construction,1071
+2024,Central,Nyandarua,Services,Wholesale and retail trade,2874
+2024,Central,Nyandarua,Services,Transport and storage,14188
+2024,Central,Nyandarua,Services,Accommodation and food services,3109
+2024,Central,Nyandarua,Services,Information and communication,1694
+2024,Central,Nyandarua,Services,Financial and insurance activities,2232
+2024,Central,Nyandarua,Services,Real estate activities,6570
+2024,Central,Nyandarua,Services,Professional and technical services,2892
+2024,Central,Nyandarua,Services,Administrative support services,1805
+2024,Central,Nyandarua,Services,Public administration and defence,11788
+2024,Central,Nyandarua,Services,Education,6978
+2024,Central,Nyandarua,Services,Human health and social work,2118
+2024,Central,Nyandarua,Services,Other service activities,2902
+2024,Central,Nyeri,Primary,"Agriculture, forestry and fishing",107225
+2024,Central,Nyeri,Primary,Mining and quarrying,4012
+2024,Central,Nyeri,Manufacturing,Manufacturing,15593
+2024,Central,Nyeri,Other industry,Electricity supply,2336
+2024,Central,Nyeri,Other industry,Water supply and waste collection,2146
+2024,Central,Nyeri,Other industry,Construction,3182
+2024,Central,Nyeri,Services,Wholesale and retail trade,27851
+2024,Central,Nyeri,Services,Transport and storage,41282
+2024,Central,Nyeri,Services,Accommodation and food services,4528
+2024,Central,Nyeri,Services,Information and communication,7375
+2024,Central,Nyeri,Services,Financial and insurance activities,11960
+2024,Central,Nyeri,Services,Real estate activities,16647
+2024,Central,Nyeri,Services,Professional and technical services,5206
+2024,Central,Nyeri,Services,Administrative support services,4359
+2024,Central,Nyeri,Services,Public administration and defence,12680
+2024,Central,Nyeri,Services,Education,12046
+2024,Central,Nyeri,Services,Human health and social work,5759
+2024,Central,Nyeri,Services,Other service activities,5058
+2024,Central,Kirinyaga,Primary,"Agriculture, forestry and fishing",75839
+2024,Central,Kirinyaga,Primary,Mining and quarrying,2550
+2024,Central,Kirinyaga,Manufacturing,Manufacturing,8976
+2024,Central,Kirinyaga,Other industry,Electricity supply,1271
+2024,Central,Kirinyaga,Other industry,Water supply and waste collection,585
+2024,Central,Kirinyaga,Other industry,Construction,1083
+2024,Central,Kirinyaga,Services,Wholesale and retail trade,10710
+2024,Central,Kirinyaga,Services,Transport and storage,24985
+2024,Central,Kirinyaga,Services,Accommodation and food services,10112
+2024,Central,Kirinyaga,Services,Information and communication,3817
+2024,Central,Kirinyaga,Services,Financial and insurance activities,3542
+2024,Central,Kirinyaga,Services,Real estate activities,11025
+2024,Central,Kirinyaga,Services,Professional and technical services,3965
+2024,Central,Kirinyaga,Services,Administrative support services,2091
+2024,Central,Kirinyaga,Services,Public administration and defence,10931
+2024,Central,Kirinyaga,Services,Education,6794
+2024,Central,Kirinyaga,Services,Human health and social work,4508
+2024,Central,Kirinyaga,Services,Other service activities,4333
+2024,Central,Murang'a,Primary,"Agriculture, forestry and fishing",144939
+2024,Central,Murang'a,Primary,Mining and quarrying,3988
+2024,Central,Murang'a,Manufacturing,Manufacturing,12489
+2024,Central,Murang'a,Other industry,Electricity supply,4336
+2024,Central,Murang'a,Other industry,Water supply and waste collection,1221
+2024,Central,Murang'a,Other industry,Construction,17273
+2024,Central,Murang'a,Services,Wholesale and retail trade,7925
+2024,Central,Murang'a,Services,Transport and storage,27276
+2024,Central,Murang'a,Services,Accommodation and food services,5325
+2024,Central,Murang'a,Services,Information and communication,4692
+2024,Central,Murang'a,Services,Financial and insurance activities,4546
+2024,Central,Murang'a,Services,Real estate activities,15096
+2024,Central,Murang'a,Services,Professional and technical services,5726
+2024,Central,Murang'a,Services,Administrative support services,3525
+2024,Central,Murang'a,Services,Public administration and defence,15881
+2024,Central,Murang'a,Services,Education,11808
+2024,Central,Murang'a,Services,Human health and social work,5276
+2024,Central,Murang'a,Services,Other service activities,5978
+2024,Central,Kiambu,Primary,"Agriculture, forestry and fishing",130260
+2024,Central,Kiambu,Primary,Mining and quarrying,7360
+2024,Central,Kiambu,Manufacturing,Manufacturing,92272
+2024,Central,Kiambu,Other industry,Electricity supply,16517
+2024,Central,Kiambu,Other industry,Water supply and waste collection,6769
+2024,Central,Kiambu,Other industry,Construction,130170
+2024,Central,Kiambu,Services,Wholesale and retail trade,45135
+2024,Central,Kiambu,Services,Transport and storage,102378
+2024,Central,Kiambu,Services,Accommodation and food services,11355
+2024,Central,Kiambu,Services,Information and communication,18562
+2024,Central,Kiambu,Services,Financial and insurance activities,29550
+2024,Central,Kiambu,Services,Real estate activities,75934
+2024,Central,Kiambu,Services,Professional and technical services,25298
+2024,Central,Kiambu,Services,Administrative support services,17486
+2024,Central,Kiambu,Services,Public administration and defence,34410
+2024,Central,Kiambu,Services,Education,40937
+2024,Central,Kiambu,Services,Human health and social work,17283
+2024,Central,Kiambu,Services,Other service activities,28022
+2024,Rift Valley,Turkana,Primary,"Agriculture, forestry and fishing",76096
+2024,Rift Valley,Turkana,Primary,Mining and quarrying,170
+2024,Rift Valley,Turkana,Manufacturing,Manufacturing,3588
+2024,Rift Valley,Turkana,Other industry,Electricity supply,236
+2024,Rift Valley,Turkana,Other industry,Water supply and waste collection,400
+2024,Rift Valley,Turkana,Other industry,Construction,7260
+2024,Rift Valley,Turkana,Services,Wholesale and retail trade,7900
+2024,Rift Valley,Turkana,Services,Transport and storage,31455
+2024,Rift Valley,Turkana,Services,Accommodation and food services,745
+2024,Rift Valley,Turkana,Services,Information and communication,1283
+2024,Rift Valley,Turkana,Services,Financial and insurance activities,1993
+2024,Rift Valley,Turkana,Services,Real estate activities,9713
+2024,Rift Valley,Turkana,Services,Professional and technical services,772
+2024,Rift Valley,Turkana,Services,Administrative support services,1166
+2024,Rift Valley,Turkana,Services,Public administration and defence,23501
+2024,Rift Valley,Turkana,Services,Education,7810
+2024,Rift Valley,Turkana,Services,Human health and social work,2446
+2024,Rift Valley,Turkana,Services,Other service activities,2240
+2024,Rift Valley,West Pokot,Primary,"Agriculture, forestry and fishing",44281
+2024,Rift Valley,West Pokot,Primary,Mining and quarrying,5073
+2024,Rift Valley,West Pokot,Manufacturing,Manufacturing,1316
+2024,Rift Valley,West Pokot,Other industry,Electricity supply,4532
+2024,Rift Valley,West Pokot,Other industry,Water supply and waste collection,294
+2024,Rift Valley,West Pokot,Other industry,Construction,983
+2024,Rift Valley,West Pokot,Services,Wholesale and retail trade,3697
+2024,Rift Valley,West Pokot,Services,Transport and storage,19837
+2024,Rift Valley,West Pokot,Services,Accommodation and food services,803
+2024,Rift Valley,West Pokot,Services,Information and communication,1057
+2024,Rift Valley,West Pokot,Services,Financial and insurance activities,482
+2024,Rift Valley,West Pokot,Services,Real estate activities,2553
+2024,Rift Valley,West Pokot,Services,Professional and technical services,484
+2024,Rift Valley,West Pokot,Services,Administrative support services,599
+2024,Rift Valley,West Pokot,Services,Public administration and defence,12061
+2024,Rift Valley,West Pokot,Services,Education,9655
+2024,Rift Valley,West Pokot,Services,Human health and social work,2440
+2024,Rift Valley,West Pokot,Services,Other service activities,1209
+2024,Rift Valley,Samburu,Primary,"Agriculture, forestry and fishing",8652
+2024,Rift Valley,Samburu,Primary,Mining and quarrying,85
+2024,Rift Valley,Samburu,Manufacturing,Manufacturing,1766
+2024,Rift Valley,Samburu,Other industry,Electricity supply,116
+2024,Rift Valley,Samburu,Other industry,Water supply and waste collection,181
+2024,Rift Valley,Samburu,Other industry,Construction,1482
+2024,Rift Valley,Samburu,Services,Wholesale and retail trade,3101
+2024,Rift Valley,Samburu,Services,Transport and storage,3523
+2024,Rift Valley,Samburu,Services,Accommodation and food services,3129
+2024,Rift Valley,Samburu,Services,Information and communication,500
+2024,Rift Valley,Samburu,Services,Financial and insurance activities,646
+2024,Rift Valley,Samburu,Services,Real estate activities,3212
+2024,Rift Valley,Samburu,Services,Professional and technical services,433
+2024,Rift Valley,Samburu,Services,Administrative support services,865
+2024,Rift Valley,Samburu,Services,Public administration and defence,10963
+2024,Rift Valley,Samburu,Services,Education,3289
+2024,Rift Valley,Samburu,Services,Human health and social work,2263
+2024,Rift Valley,Samburu,Services,Other service activities,822
+2024,Rift Valley,Trans Nzoia,Primary,"Agriculture, forestry and fishing",104498
+2024,Rift Valley,Trans Nzoia,Primary,Mining and quarrying,488
+2024,Rift Valley,Trans Nzoia,Manufacturing,Manufacturing,7147
+2024,Rift Valley,Trans Nzoia,Other industry,Electricity supply,1025
+2024,Rift Valley,Trans Nzoia,Other industry,Water supply and waste collection,615
+2024,Rift Valley,Trans Nzoia,Other industry,Construction,5919
+2024,Rift Valley,Trans Nzoia,Services,Wholesale and retail trade,22423
+2024,Rift Valley,Trans Nzoia,Services,Transport and storage,41046
+2024,Rift Valley,Trans Nzoia,Services,Accommodation and food services,4444
+2024,Rift Valley,Trans Nzoia,Services,Information and communication,6896
+2024,Rift Valley,Trans Nzoia,Services,Financial and insurance activities,4704
+2024,Rift Valley,Trans Nzoia,Services,Real estate activities,12179
+2024,Rift Valley,Trans Nzoia,Services,Professional and technical services,2966
+2024,Rift Valley,Trans Nzoia,Services,Administrative support services,1836
+2024,Rift Valley,Trans Nzoia,Services,Public administration and defence,12817
+2024,Rift Valley,Trans Nzoia,Services,Education,11663
+2024,Rift Valley,Trans Nzoia,Services,Human health and social work,3624
+2024,Rift Valley,Trans Nzoia,Services,Other service activities,5366
+2024,Rift Valley,Uasin Gishu,Primary,"Agriculture, forestry and fishing",115076
+2024,Rift Valley,Uasin Gishu,Primary,Mining and quarrying,1276
+2024,Rift Valley,Uasin Gishu,Manufacturing,Manufacturing,14130
+2024,Rift Valley,Uasin Gishu,Other industry,Electricity supply,6658
+2024,Rift Valley,Uasin Gishu,Other industry,Water supply and waste collection,2015
+2024,Rift Valley,Uasin Gishu,Other industry,Construction,16335
+2024,Rift Valley,Uasin Gishu,Services,Wholesale and retail trade,30403
+2024,Rift Valley,Uasin Gishu,Services,Transport and storage,62982
+2024,Rift Valley,Uasin Gishu,Services,Accommodation and food services,8842
+2024,Rift Valley,Uasin Gishu,Services,Information and communication,3761
+2024,Rift Valley,Uasin Gishu,Services,Financial and insurance activities,22940
+2024,Rift Valley,Uasin Gishu,Services,Real estate activities,28676
+2024,Rift Valley,Uasin Gishu,Services,Professional and technical services,7459
+2024,Rift Valley,Uasin Gishu,Services,Administrative support services,4271
+2024,Rift Valley,Uasin Gishu,Services,Public administration and defence,16851
+2024,Rift Valley,Uasin Gishu,Services,Education,29289
+2024,Rift Valley,Uasin Gishu,Services,Human health and social work,13512
+2024,Rift Valley,Uasin Gishu,Services,Other service activities,8782
+2024,Rift Valley,Elgeyo/Marakwet,Primary,"Agriculture, forestry and fishing",94130
+2024,Rift Valley,Elgeyo/Marakwet,Primary,Mining and quarrying,868
+2024,Rift Valley,Elgeyo/Marakwet,Manufacturing,Manufacturing,3202
+2024,Rift Valley,Elgeyo/Marakwet,Other industry,Electricity supply,185
+2024,Rift Valley,Elgeyo/Marakwet,Other industry,Water supply and waste collection,261
+2024,Rift Valley,Elgeyo/Marakwet,Other industry,Construction,1655
+2024,Rift Valley,Elgeyo/Marakwet,Services,Wholesale and retail trade,2925
+2024,Rift Valley,Elgeyo/Marakwet,Services,Transport and storage,17134
+2024,Rift Valley,Elgeyo/Marakwet,Services,Accommodation and food services,447
+2024,Rift Valley,Elgeyo/Marakwet,Services,Information and communication,1907
+2024,Rift Valley,Elgeyo/Marakwet,Services,Financial and insurance activities,611
+2024,Rift Valley,Elgeyo/Marakwet,Services,Real estate activities,4215
+2024,Rift Valley,Elgeyo/Marakwet,Services,Professional and technical services,982
+2024,Rift Valley,Elgeyo/Marakwet,Services,Administrative support services,839
+2024,Rift Valley,Elgeyo/Marakwet,Services,Public administration and defence,10287
+2024,Rift Valley,Elgeyo/Marakwet,Services,Education,6598
+2024,Rift Valley,Elgeyo/Marakwet,Services,Human health and social work,3112
+2024,Rift Valley,Elgeyo/Marakwet,Services,Other service activities,1116
+2024,Rift Valley,Nandi,Primary,"Agriculture, forestry and fishing",134622
+2024,Rift Valley,Nandi,Primary,Mining and quarrying,1061
+2024,Rift Valley,Nandi,Manufacturing,Manufacturing,17780
+2024,Rift Valley,Nandi,Other industry,Electricity supply,1303
+2024,Rift Valley,Nandi,Other industry,Water supply and waste collection,583
+2024,Rift Valley,Nandi,Other industry,Construction,2387
+2024,Rift Valley,Nandi,Services,Wholesale and retail trade,5186
+2024,Rift Valley,Nandi,Services,Transport and storage,18787
+2024,Rift Valley,Nandi,Services,Accommodation and food services,2604
+2024,Rift Valley,Nandi,Services,Information and communication,2808
+2024,Rift Valley,Nandi,Services,Financial and insurance activities,2081
+2024,Rift Valley,Nandi,Services,Real estate activities,8829
+2024,Rift Valley,Nandi,Services,Professional and technical services,2738
+2024,Rift Valley,Nandi,Services,Administrative support services,1621
+2024,Rift Valley,Nandi,Services,Public administration and defence,13575
+2024,Rift Valley,Nandi,Services,Education,10988
+2024,Rift Valley,Nandi,Services,Human health and social work,5656
+2024,Rift Valley,Nandi,Services,Other service activities,3830
+2024,Rift Valley,Baringo,Primary,"Agriculture, forestry and fishing",49063
+2024,Rift Valley,Baringo,Primary,Mining and quarrying,225
+2024,Rift Valley,Baringo,Manufacturing,Manufacturing,6082
+2024,Rift Valley,Baringo,Other industry,Electricity supply,414
+2024,Rift Valley,Baringo,Other industry,Water supply and waste collection,414
+2024,Rift Valley,Baringo,Other industry,Construction,2802
+2024,Rift Valley,Baringo,Services,Wholesale and retail trade,3346
+2024,Rift Valley,Baringo,Services,Transport and storage,17926
+2024,Rift Valley,Baringo,Services,Accommodation and food services,453
+2024,Rift Valley,Baringo,Services,Information and communication,3191
+2024,Rift Valley,Baringo,Services,Financial and insurance activities,2217
+2024,Rift Valley,Baringo,Services,Real estate activities,4340
+2024,Rift Valley,Baringo,Services,Professional and technical services,2239
+2024,Rift Valley,Baringo,Services,Administrative support services,1849
+2024,Rift Valley,Baringo,Services,Public administration and defence,12904
+2024,Rift Valley,Baringo,Services,Education,8138
+2024,Rift Valley,Baringo,Services,Human health and social work,2031
+2024,Rift Valley,Baringo,Services,Other service activities,2080
+2024,Rift Valley,Laikipia,Primary,"Agriculture, forestry and fishing",32270
+2024,Rift Valley,Laikipia,Primary,Mining and quarrying,209
+2024,Rift Valley,Laikipia,Manufacturing,Manufacturing,3863
+2024,Rift Valley,Laikipia,Other industry,Electricity supply,987
+2024,Rift Valley,Laikipia,Other industry,Water supply and waste collection,1386
+2024,Rift Valley,Laikipia,Other industry,Construction,12915
+2024,Rift Valley,Laikipia,Services,Wholesale and retail trade,13753
+2024,Rift Valley,Laikipia,Services,Transport and storage,22837
+2024,Rift Valley,Laikipia,Services,Accommodation and food services,4191
+2024,Rift Valley,Laikipia,Services,Information and communication,3210
+2024,Rift Valley,Laikipia,Services,Financial and insurance activities,4400
+2024,Rift Valley,Laikipia,Services,Real estate activities,8497
+2024,Rift Valley,Laikipia,Services,Professional and technical services,2310
+2024,Rift Valley,Laikipia,Services,Administrative support services,2366
+2024,Rift Valley,Laikipia,Services,Public administration and defence,10594
+2024,Rift Valley,Laikipia,Services,Education,7165
+2024,Rift Valley,Laikipia,Services,Human health and social work,1833
+2024,Rift Valley,Laikipia,Services,Other service activities,3179
+2024,Rift Valley,Nakuru,Primary,"Agriculture, forestry and fishing",227544
+2024,Rift Valley,Nakuru,Primary,Mining and quarrying,1064
+2024,Rift Valley,Nakuru,Manufacturing,Manufacturing,48792
+2024,Rift Valley,Nakuru,Other industry,Electricity supply,73984
+2024,Rift Valley,Nakuru,Other industry,Water supply and waste collection,3812
+2024,Rift Valley,Nakuru,Other industry,Construction,38410
+2024,Rift Valley,Nakuru,Services,Wholesale and retail trade,74709
+2024,Rift Valley,Nakuru,Services,Transport and storage,110806
+2024,Rift Valley,Nakuru,Services,Accommodation and food services,18649
+2024,Rift Valley,Nakuru,Services,Information and communication,12221
+2024,Rift Valley,Nakuru,Services,Financial and insurance activities,26131
+2024,Rift Valley,Nakuru,Services,Real estate activities,38137
+2024,Rift Valley,Nakuru,Services,Professional and technical services,11796
+2024,Rift Valley,Nakuru,Services,Administrative support services,8939
+2024,Rift Valley,Nakuru,Services,Public administration and defence,30476
+2024,Rift Valley,Nakuru,Services,Education,27040
+2024,Rift Valley,Nakuru,Services,Human health and social work,11757
+2024,Rift Valley,Nakuru,Services,Other service activities,15430
+2024,Rift Valley,Narok,Primary,"Agriculture, forestry and fishing",123818
+2024,Rift Valley,Narok,Primary,Mining and quarrying,381
+2024,Rift Valley,Narok,Manufacturing,Manufacturing,10173
+2024,Rift Valley,Narok,Other industry,Electricity supply,371
+2024,Rift Valley,Narok,Other industry,Water supply and waste collection,742
+2024,Rift Valley,Narok,Other industry,Construction,2436
+2024,Rift Valley,Narok,Services,Wholesale and retail trade,8514
+2024,Rift Valley,Narok,Services,Transport and storage,27020
+2024,Rift Valley,Narok,Services,Accommodation and food services,2552
+2024,Rift Valley,Narok,Services,Information and communication,7297
+2024,Rift Valley,Narok,Services,Financial and insurance activities,2748
+2024,Rift Valley,Narok,Services,Real estate activities,12430
+2024,Rift Valley,Narok,Services,Professional and technical services,2121
+2024,Rift Valley,Narok,Services,Administrative support services,1783
+2024,Rift Valley,Narok,Services,Public administration and defence,22785
+2024,Rift Valley,Narok,Services,Education,15868
+2024,Rift Valley,Narok,Services,Human health and social work,11789
+2024,Rift Valley,Narok,Services,Other service activities,4323
+2024,Rift Valley,Kajiado,Primary,"Agriculture, forestry and fishing",35508
+2024,Rift Valley,Kajiado,Primary,Mining and quarrying,5012
+2024,Rift Valley,Kajiado,Manufacturing,Manufacturing,13676
+2024,Rift Valley,Kajiado,Other industry,Electricity supply,9992
+2024,Rift Valley,Kajiado,Other industry,Water supply and waste collection,671
+2024,Rift Valley,Kajiado,Other industry,Construction,20527
+2024,Rift Valley,Kajiado,Services,Wholesale and retail trade,12272
+2024,Rift Valley,Kajiado,Services,Transport and storage,27336
+2024,Rift Valley,Kajiado,Services,Accommodation and food services,8538
+2024,Rift Valley,Kajiado,Services,Information and communication,8245
+2024,Rift Valley,Kajiado,Services,Financial and insurance activities,8098
+2024,Rift Valley,Kajiado,Services,Real estate activities,38676
+2024,Rift Valley,Kajiado,Services,Professional and technical services,6991
+2024,Rift Valley,Kajiado,Services,Administrative support services,5186
+2024,Rift Valley,Kajiado,Services,Public administration and defence,19726
+2024,Rift Valley,Kajiado,Services,Education,9238
+2024,Rift Valley,Kajiado,Services,Human health and social work,6484
+2024,Rift Valley,Kajiado,Services,Other service activities,10360
+2024,Rift Valley,Kericho,Primary,"Agriculture, forestry and fishing",115342
+2024,Rift Valley,Kericho,Primary,Mining and quarrying,262
+2024,Rift Valley,Kericho,Manufacturing,Manufacturing,19810
+2024,Rift Valley,Kericho,Other industry,Electricity supply,1774
+2024,Rift Valley,Kericho,Other industry,Water supply and waste collection,806
+2024,Rift Valley,Kericho,Other industry,Construction,7361
+2024,Rift Valley,Kericho,Services,Wholesale and retail trade,15972
+2024,Rift Valley,Kericho,Services,Transport and storage,23560
+2024,Rift Valley,Kericho,Services,Accommodation and food services,4139
+2024,Rift Valley,Kericho,Services,Information and communication,3737
+2024,Rift Valley,Kericho,Services,Financial and insurance activities,6288
+2024,Rift Valley,Kericho,Services,Real estate activities,10465
+2024,Rift Valley,Kericho,Services,Professional and technical services,3359
+2024,Rift Valley,Kericho,Services,Administrative support services,2262
+2024,Rift Valley,Kericho,Services,Public administration and defence,13253
+2024,Rift Valley,Kericho,Services,Education,13289
+2024,Rift Valley,Kericho,Services,Human health and social work,7439
+2024,Rift Valley,Kericho,Services,Other service activities,4100
+2024,Rift Valley,Bomet,Primary,"Agriculture, forestry and fishing",112380
+2024,Rift Valley,Bomet,Primary,Mining and quarrying,1110
+2024,Rift Valley,Bomet,Manufacturing,Manufacturing,19232
+2024,Rift Valley,Bomet,Other industry,Electricity supply,1281
+2024,Rift Valley,Bomet,Other industry,Water supply and waste collection,485
+2024,Rift Valley,Bomet,Other industry,Construction,16683
+2024,Rift Valley,Bomet,Services,Wholesale and retail trade,1835
+2024,Rift Valley,Bomet,Services,Transport and storage,20436
+2024,Rift Valley,Bomet,Services,Accommodation and food services,2040
+2024,Rift Valley,Bomet,Services,Information and communication,1479
+2024,Rift Valley,Bomet,Services,Financial and insurance activities,1622
+2024,Rift Valley,Bomet,Services,Real estate activities,5024
+2024,Rift Valley,Bomet,Services,Professional and technical services,2684
+2024,Rift Valley,Bomet,Services,Administrative support services,1695
+2024,Rift Valley,Bomet,Services,Public administration and defence,14563
+2024,Rift Valley,Bomet,Services,Education,12576
+2024,Rift Valley,Bomet,Services,Human health and social work,3742
+2024,Rift Valley,Bomet,Services,Other service activities,3274
+2024,Western,Kakamega,Primary,"Agriculture, forestry and fishing",122370
+2024,Western,Kakamega,Primary,Mining and quarrying,2581
+2024,Western,Kakamega,Manufacturing,Manufacturing,20387
+2024,Western,Kakamega,Other industry,Electricity supply,1022
+2024,Western,Kakamega,Other industry,Water supply and waste collection,1661
+2024,Western,Kakamega,Other industry,Construction,5393
+2024,Western,Kakamega,Services,Wholesale and retail trade,20038
+2024,Western,Kakamega,Services,Transport and storage,33126
+2024,Western,Kakamega,Services,Accommodation and food services,4735
+2024,Western,Kakamega,Services,Information and communication,8498
+2024,Western,Kakamega,Services,Financial and insurance activities,5402
+2024,Western,Kakamega,Services,Real estate activities,20226
+2024,Western,Kakamega,Services,Professional and technical services,5571
+2024,Western,Kakamega,Services,Administrative support services,3931
+2024,Western,Kakamega,Services,Public administration and defence,25781
+2024,Western,Kakamega,Services,Education,26421
+2024,Western,Kakamega,Services,Human health and social work,3772
+2024,Western,Kakamega,Services,Other service activities,7453
+2024,Western,Vihiga,Primary,"Agriculture, forestry and fishing",51140
+2024,Western,Vihiga,Primary,Mining and quarrying,2983
+2024,Western,Vihiga,Manufacturing,Manufacturing,1877
+2024,Western,Vihiga,Other industry,Electricity supply,497
+2024,Western,Vihiga,Other industry,Water supply and waste collection,462
+2024,Western,Vihiga,Other industry,Construction,9061
+2024,Western,Vihiga,Services,Wholesale and retail trade,4531
+2024,Western,Vihiga,Services,Transport and storage,11416
+2024,Western,Vihiga,Services,Accommodation and food services,84
+2024,Western,Vihiga,Services,Information and communication,1199
+2024,Western,Vihiga,Services,Financial and insurance activities,1233
+2024,Western,Vihiga,Services,Real estate activities,8823
+2024,Western,Vihiga,Services,Professional and technical services,1918
+2024,Western,Vihiga,Services,Administrative support services,1497
+2024,Western,Vihiga,Services,Public administration and defence,3307
+2024,Western,Vihiga,Services,Education,10861
+2024,Western,Vihiga,Services,Human health and social work,3102
+2024,Western,Vihiga,Services,Other service activities,2709
+2024,Western,Bungoma,Primary,"Agriculture, forestry and fishing",133397
+2024,Western,Bungoma,Primary,Mining and quarrying,543
+2024,Western,Bungoma,Manufacturing,Manufacturing,10910
+2024,Western,Bungoma,Other industry,Electricity supply,1595
+2024,Western,Bungoma,Other industry,Water supply and waste collection,1209
+2024,Western,Bungoma,Other industry,Construction,8639
+2024,Western,Bungoma,Services,Wholesale and retail trade,14698
+2024,Western,Bungoma,Services,Transport and storage,44050
+2024,Western,Bungoma,Services,Accommodation and food services,4398
+2024,Western,Bungoma,Services,Information and communication,5510
+2024,Western,Bungoma,Services,Financial and insurance activities,4594
+2024,Western,Bungoma,Services,Real estate activities,13494
+2024,Western,Bungoma,Services,Professional and technical services,4678
+2024,Western,Bungoma,Services,Administrative support services,3047
+2024,Western,Bungoma,Services,Public administration and defence,22988
+2024,Western,Bungoma,Services,Education,22787
+2024,Western,Bungoma,Services,Human health and social work,4483
+2024,Western,Bungoma,Services,Other service activities,6280
+2024,Western,Busia,Primary,"Agriculture, forestry and fishing",46552
+2024,Western,Busia,Primary,Mining and quarrying,527
+2024,Western,Busia,Manufacturing,Manufacturing,4129
+2024,Western,Busia,Other industry,Electricity supply,497
+2024,Western,Busia,Other industry,Water supply and waste collection,534
+2024,Western,Busia,Other industry,Construction,12204
+2024,Western,Busia,Services,Wholesale and retail trade,3782
+2024,Western,Busia,Services,Transport and storage,17542
+2024,Western,Busia,Services,Accommodation and food services,350
+2024,Western,Busia,Services,Information and communication,1515
+2024,Western,Busia,Services,Financial and insurance activities,2252
+2024,Western,Busia,Services,Real estate activities,5845
+2024,Western,Busia,Services,Professional and technical services,2252
+2024,Western,Busia,Services,Administrative support services,1422
+2024,Western,Busia,Services,Public administration and defence,14091
+2024,Western,Busia,Services,Education,12214
+2024,Western,Busia,Services,Human health and social work,3206
+2024,Western,Busia,Services,Other service activities,4117
+2024,Nyanza,Siaya,Primary,"Agriculture, forestry and fishing",67741
+2024,Nyanza,Siaya,Primary,Mining and quarrying,2033
+2024,Nyanza,Siaya,Manufacturing,Manufacturing,4606
+2024,Nyanza,Siaya,Other industry,Electricity supply,561
+2024,Nyanza,Siaya,Other industry,Water supply and waste collection,732
+2024,Nyanza,Siaya,Other industry,Construction,9848
+2024,Nyanza,Siaya,Services,Wholesale and retail trade,1735
+2024,Nyanza,Siaya,Services,Transport and storage,19435
+2024,Nyanza,Siaya,Services,Accommodation and food services,985
+2024,Nyanza,Siaya,Services,Information and communication,3475
+2024,Nyanza,Siaya,Services,Financial and insurance activities,1302
+2024,Nyanza,Siaya,Services,Real estate activities,8612
+2024,Nyanza,Siaya,Services,Professional and technical services,3683
+2024,Nyanza,Siaya,Services,Administrative support services,1662
+2024,Nyanza,Siaya,Services,Public administration and defence,13145
+2024,Nyanza,Siaya,Services,Education,15435
+2024,Nyanza,Siaya,Services,Human health and social work,3694
+2024,Nyanza,Siaya,Services,Other service activities,5710
+2024,Nyanza,Kisumu,Primary,"Agriculture, forestry and fishing",58886
+2024,Nyanza,Kisumu,Primary,Mining and quarrying,2928
+2024,Nyanza,Kisumu,Manufacturing,Manufacturing,41477
+2024,Nyanza,Kisumu,Other industry,Electricity supply,8568
+2024,Nyanza,Kisumu,Other industry,Water supply and waste collection,2386
+2024,Nyanza,Kisumu,Other industry,Construction,25891
+2024,Nyanza,Kisumu,Services,Wholesale and retail trade,26453
+2024,Nyanza,Kisumu,Services,Transport and storage,64446
+2024,Nyanza,Kisumu,Services,Accommodation and food services,9386
+2024,Nyanza,Kisumu,Services,Information and communication,6284
+2024,Nyanza,Kisumu,Services,Financial and insurance activities,19364
+2024,Nyanza,Kisumu,Services,Real estate activities,42883
+2024,Nyanza,Kisumu,Services,Professional and technical services,7081
+2024,Nyanza,Kisumu,Services,Administrative support services,4983
+2024,Nyanza,Kisumu,Services,Public administration and defence,22238
+2024,Nyanza,Kisumu,Services,Education,19302
+2024,Nyanza,Kisumu,Services,Human health and social work,6485
+2024,Nyanza,Kisumu,Services,Other service activities,8587
+2024,Nyanza,Homa Bay,Primary,"Agriculture, forestry and fishing",94619
+2024,Nyanza,Homa Bay,Primary,Mining and quarrying,763
+2024,Nyanza,Homa Bay,Manufacturing,Manufacturing,6469
+2024,Nyanza,Homa Bay,Other industry,Electricity supply,474
+2024,Nyanza,Homa Bay,Other industry,Water supply and waste collection,643
+2024,Nyanza,Homa Bay,Other industry,Construction,3800
+2024,Nyanza,Homa Bay,Services,Wholesale and retail trade,7048
+2024,Nyanza,Homa Bay,Services,Transport and storage,24660
+2024,Nyanza,Homa Bay,Services,Accommodation and food services,2578
+2024,Nyanza,Homa Bay,Services,Information and communication,2509
+2024,Nyanza,Homa Bay,Services,Financial and insurance activities,1845
+2024,Nyanza,Homa Bay,Services,Real estate activities,7262
+2024,Nyanza,Homa Bay,Services,Professional and technical services,3637
+2024,Nyanza,Homa Bay,Services,Administrative support services,2060
+2024,Nyanza,Homa Bay,Services,Public administration and defence,16603
+2024,Nyanza,Homa Bay,Services,Education,16253
+2024,Nyanza,Homa Bay,Services,Human health and social work,4725
+2024,Nyanza,Homa Bay,Services,Other service activities,5402
+2024,Nyanza,Migori,Primary,"Agriculture, forestry and fishing",73311
+2024,Nyanza,Migori,Primary,Mining and quarrying,10779
+2024,Nyanza,Migori,Manufacturing,Manufacturing,4900
+2024,Nyanza,Migori,Other industry,Electricity supply,622
+2024,Nyanza,Migori,Other industry,Water supply and waste collection,549
+2024,Nyanza,Migori,Other industry,Construction,1913
+2024,Nyanza,Migori,Services,Wholesale and retail trade,6220
+2024,Nyanza,Migori,Services,Transport and storage,23526
+2024,Nyanza,Migori,Services,Accommodation and food services,2960
+2024,Nyanza,Migori,Services,Information and communication,2879
+2024,Nyanza,Migori,Services,Financial and insurance activities,1918
+2024,Nyanza,Migori,Services,Real estate activities,6745
+2024,Nyanza,Migori,Services,Professional and technical services,3117
+2024,Nyanza,Migori,Services,Administrative support services,1720
+2024,Nyanza,Migori,Services,Public administration and defence,16042
+2024,Nyanza,Migori,Services,Education,17735
+2024,Nyanza,Migori,Services,Human health and social work,4359
+2024,Nyanza,Migori,Services,Other service activities,4900
+2024,Nyanza,Kisii,Primary,"Agriculture, forestry and fishing",114734
+2024,Nyanza,Kisii,Primary,Mining and quarrying,735
+2024,Nyanza,Kisii,Manufacturing,Manufacturing,8188
+2024,Nyanza,Kisii,Other industry,Electricity supply,1180
+2024,Nyanza,Kisii,Other industry,Water supply and waste collection,1070
+2024,Nyanza,Kisii,Other industry,Construction,10234
+2024,Nyanza,Kisii,Services,Wholesale and retail trade,15004
+2024,Nyanza,Kisii,Services,Transport and storage,52578
+2024,Nyanza,Kisii,Services,Accommodation and food services,4632
+2024,Nyanza,Kisii,Services,Information and communication,1985
+2024,Nyanza,Kisii,Services,Financial and insurance activities,7863
+2024,Nyanza,Kisii,Services,Real estate activities,12919
+2024,Nyanza,Kisii,Services,Professional and technical services,4525
+2024,Nyanza,Kisii,Services,Administrative support services,3292
+2024,Nyanza,Kisii,Services,Public administration and defence,19556
+2024,Nyanza,Kisii,Services,Education,20566
+2024,Nyanza,Kisii,Services,Human health and social work,6129
+2024,Nyanza,Kisii,Services,Other service activities,4773
+2024,Nyanza,Nyamira,Primary,"Agriculture, forestry and fishing",83126
+2024,Nyanza,Nyamira,Primary,Mining and quarrying,2463
+2024,Nyanza,Nyamira,Manufacturing,Manufacturing,7826
+2024,Nyanza,Nyamira,Other industry,Electricity supply,786
+2024,Nyanza,Nyamira,Other industry,Water supply and waste collection,462
+2024,Nyanza,Nyamira,Other industry,Construction,5981
+2024,Nyanza,Nyamira,Services,Wholesale and retail trade,6601
+2024,Nyanza,Nyamira,Services,Transport and storage,21185
+2024,Nyanza,Nyamira,Services,Accommodation and food services,2714
+2024,Nyanza,Nyamira,Services,Information and communication,1737
+2024,Nyanza,Nyamira,Services,Financial and insurance activities,1153
+2024,Nyanza,Nyamira,Services,Real estate activities,6281
+2024,Nyanza,Nyamira,Services,Professional and technical services,1560
+2024,Nyanza,Nyamira,Services,Administrative support services,1378
+2024,Nyanza,Nyamira,Services,Public administration and defence,11325
+2024,Nyanza,Nyamira,Services,Education,8445
+2024,Nyanza,Nyamira,Services,Human health and social work,4925
+2024,Nyanza,Nyamira,Services,Other service activities,1803
+2024,Nairobi,Nairobi City,Primary,"Agriculture, forestry and fishing",7166
+2024,Nairobi,Nairobi City,Primary,Mining and quarrying,1351
+2024,Nairobi,Nairobi City,Manufacturing,Manufacturing,420449
+2024,Nairobi,Nairobi City,Other industry,Electricity supply,50860
+2024,Nairobi,Nairobi City,Other industry,Water supply and waste collection,21533
+2024,Nairobi,Nairobi City,Other industry,Construction,417029
+2024,Nairobi,Nairobi City,Services,Wholesale and retail trade,580799
+2024,Nairobi,Nairobi City,Services,Transport and storage,608682
+2024,Nairobi,Nairobi City,Services,Accommodation and food services,55320
+2024,Nairobi,Nairobi City,Services,Information and communication,167255
+2024,Nairobi,Nairobi City,Services,Financial and insurance activities,977348
+2024,Nairobi,Nairobi City,Services,Real estate activities,674468
+2024,Nairobi,Nairobi City,Services,Professional and technical services,53828
+2024,Nairobi,Nairobi City,Services,Administrative support services,45494
+2024,Nairobi,Nairobi City,Services,Public administration and defence,63456
+2024,Nairobi,Nairobi City,Services,Education,60606
+2024,Nairobi,Nairobi City,Services,Human health and social work,50964
+2024,Nairobi,Nairobi City,Services,Other service activities,71412
