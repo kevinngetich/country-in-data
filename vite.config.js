@@ -1,12 +1,10 @@
 import { defineConfig } from 'vite';
 
-// GitHub Pages serves project sites from https://<user>.github.io/<repo>/,
-// so assets need a base path. Set REPO_NAME in CI (see .github/workflows/deploy.yml)
-// or hardcode it here. Local dev always uses '/'.
-const repo = process.env.REPO_NAME;
+// Note to self: If you change the repo name, make sure to update this variable as well.
+const GITHUB_REPO = 'country-in-data';
 
 export default defineConfig(({ command }) => ({
-  base: command === 'build' && repo ? `/${repo}/` : '/',
+  base: command === 'build' ? `/${GITHUB_REPO}/` : '/',
   server: { port: 5173, open: true },
   build: { outDir: 'dist', sourcemap: true },
 }));
