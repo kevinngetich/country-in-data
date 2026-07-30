@@ -8,8 +8,7 @@ counties producing it.
 First dataset: **Gross County Product** — national GVA broken down by county × economic activity.
 
 > ⚠️ The CSV in `public/data/` is **placeholder data based on an AI-extracted dataset from GCP Report 2025** and as such may have some flaws
-> shape. Only the headline national shares of the four largest counties reflect
-> published KNBS figures. See [Replacing the data](#replacing-the-data).
+> shape. See [Replacing the data](#replacing-the-data).
 
 ---
 
